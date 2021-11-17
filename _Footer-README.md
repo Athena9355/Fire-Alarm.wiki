@@ -1,6 +1,6 @@
 **Reference of the page**: [link](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)<br>
 <br>
-
+### README ###
 **Purpose of README**:
 1. to link all tangibles onto the readme for users to easily navigate all the informations of the project
 2. guidelines to the website/project
