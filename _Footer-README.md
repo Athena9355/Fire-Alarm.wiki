@@ -1,0 +1,20 @@
+**Reference of the page**: [link](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)<br>
+<br>
+
+**Purpose of README**:
+1. to link all tangibles onto the readme for users to easily navigate all the informations of the project
+2. guidelines to the website/project
+
+**What information to include in README**:
+1. What the project does
+2. Why the project is useful
+3. Objective of the project
+4. How users can get started with the project
+5. Where users can get help with your project
+6. Who maintains and contributes to the project
+7. The roles of each member
+8. Tangibles to each member's profiles
+
+
+
+For more detail, click [here](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
