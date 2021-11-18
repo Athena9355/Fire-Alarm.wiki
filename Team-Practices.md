@@ -42,7 +42,7 @@ For more detail, click [here](https://docs.github.com/en/communities/documenting
 **Reference of the section**: [link](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)<br>
 <br>
 ### ISSUES ###
-* Methods of creating an issue
+Methods of creating an issue
 > 1. identify what the issue is
 > 2. decide (as a group) who will be responsible for the issue
 > 3. create an issue on the scrum board and assign it to the people from (2)
