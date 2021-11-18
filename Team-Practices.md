@@ -22,3 +22,19 @@ Welcome to the Fire-Alarm wiki! On this page, you will find the team practice fo
 
 
 For more detail, click [here](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
+
+
+**Reference of the page**: [link](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)<br>
+<br>
+### WIKIS ###
+**Purpose of WIKI**:
+1. 
+
+**What you can find in WIKI**:
+1. 
+
+
+
+For more detail, click [here](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
+
+
