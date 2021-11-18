@@ -2,8 +2,9 @@
 Welcome to the Fire-Alarm wiki! On this page, you will find the team practice for Fire Alarms. The purpose of establishing team practice is to allow members of the team to easily access and organize their works. Team practices are subject to change when better alternatives are mentioned.
 
 
-**Reference of the section**: [link](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
+
 ### README ###
+**Reference of the section**: [link](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
 **Purpose of README**:
 > 1. to link all tangibles onto the readme for users to easily navigate all the informations of the project
 > 2. guidelines to the website/project
@@ -22,9 +23,9 @@ For more detail, click [here](https://docs.github.com/en/repositories/managing-y
 <br>
 <br>
 
-**Reference of the section**: [link](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)<br>
-### WIKIS ###
 
+### WIKIS ###
+**Reference of the section**: [link](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)<br>
 **Purpose of WIKI**:
 > 1. section for hosting documents
 > 2. long-term goals for the project
@@ -37,8 +38,9 @@ For more detail, click [here](https://docs.github.com/en/communities/documenting
 <br>
 <br>
 
-**Reference of the section**: [link](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)<br>
+
 ### ISSUES ###
+**Reference of the section**: [link](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)<br>
 **Methods of creating an issue**
 > 1. identify what the issue is
 > 2. decide (as a group) who will be responsible for the issue
@@ -47,8 +49,8 @@ For more detail, click [here](https://docs.github.com/en/communities/documenting
 > 5. for how to add an issue on the scrum board, please visit [here](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue)
 
 **Tracking progress**
+**Reference of the section**: [link](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)<br>
 > 1. remember to move the issue to its appropriate category: To do/Backlog, In progress, Completed, Deployed, Review Ready/Teacher Ready, Done
-
 For more detail, click [here](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)
 
 
