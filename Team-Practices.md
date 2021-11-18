@@ -47,6 +47,7 @@ Methods of creating an issue
 > 2. decide (as a group) who will be responsible for the issue
 > 3. create an issue on the scrum board and assign it to the people from (2)
 > 4. add check boxes under each issue
+> 5. for how to add an issue, please visit [here](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue)
 
 For more detail, click [here](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)
 
