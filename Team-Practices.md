@@ -3,7 +3,6 @@ Welcome to the Fire-Alarm wiki! On this page, you will find the team practice fo
 
 
 **Reference of the section**: [link](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)<br>
-<br>
 ### README ###
 **Purpose of README**:
 > 1. to link all tangibles onto the readme for users to easily navigate all the informations of the project
@@ -18,11 +17,10 @@ Welcome to the Fire-Alarm wiki! On this page, you will find the team practice fo
 > 6. Who maintains and contributes to the project
 > 7. The roles of each member
 > 8. Tangibles to each member's profiles
-
-
-
 For more detail, click [here](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
 
+<br>
+<br>
 
 **Reference of the section**: [link](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)<br>
 <br>
@@ -37,7 +35,8 @@ For more detail, click [here](https://docs.github.com/en/repositories/managing-y
 
 For more detail, click [here](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
 
-
+<br>
+<br>
 
 **Reference of the section**: [link](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)<br>
 <br>
