@@ -6,18 +6,18 @@ Welcome to the Fire-Alarm wiki! On this page, you will find the team practice fo
 <br>
 ### README ###
 **Purpose of README**:
-1. to link all tangibles onto the readme for users to easily navigate all the informations of the project
-2. guidelines to the website/project
+> 1. to link all tangibles onto the readme for users to easily navigate all the informations of the project
+> 2. guidelines to the website/project
 
 **What information to include in README**:
-1. What the project does
-2. Why the project is useful
-3. Objective of the project
-4. How users can get started with the project
-5. Where users can get help with your project
-6. Who maintains and contributes to the project
-7. The roles of each member
-8. Tangibles to each member's profiles
+> 1. What the project does
+> 2. Why the project is useful
+> 3. Objective of the project
+> 4. How users can get started with the project
+> 5. Where users can get help with your project
+> 6. Who maintains and contributes to the project
+> 7. The roles of each member
+> 8. Tangibles to each member's profiles
 
 
 
@@ -29,11 +29,11 @@ For more detail, click [here](https://docs.github.com/en/repositories/managing-y
 ### WIKIS ###
 
 **Purpose of WIKI**:
-1. section for hosting documents
-2. long-term goals for the project
-3. explain how to navigate the website
-4. provide additional documents on top of what is already included in README
-5. For our team, we will include our team practices in WIKI
+> 1. section for hosting documents
+> 2. long-term goals for the project
+> 3. explain how to navigate the website
+> 4. provide additional documents on top of what is already included in README
+> 5. For our team, we will include our team practices in WIKI
 
 For more detail, click [here](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
 
