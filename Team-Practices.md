@@ -2,7 +2,7 @@
 Welcome to the Fire-Alarm wiki! On this page, you will find the team practice for Fire Alarms. The purpose of establishing team practice is to allow members of the team to easily access and organize their works. Team practices are subject to change when better alternatives are mentioned.
 
 
-**Reference of the page**: [link](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)<br>
+**Reference of the section**: [link](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)<br>
 <br>
 ### README ###
 **Purpose of README**:
@@ -24,7 +24,7 @@ Welcome to the Fire-Alarm wiki! On this page, you will find the team practice fo
 For more detail, click [here](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
 
 
-**Reference of the page**: [link](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)<br>
+**Reference of the section**: [link](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)<br>
 <br>
 ### WIKIS ###
 
@@ -36,5 +36,15 @@ For more detail, click [here](https://docs.github.com/en/repositories/managing-y
 5. For our team, we will include our team practices in WIKI
 
 For more detail, click [here](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
+
+
+
+**Reference of the section**: [link](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)<br>
+<br>
+### ISSUES ###
+
+
+
+For more detail, click [here](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues)
 
 
