@@ -1,4 +1,4 @@
-Brainstorming Project Ideas: People's Guide to San Diego Food 
+Brainstorming Project Ideas: YourChoice
 
 take input from what type of restaurant the user wants and generate one that fits what they might want to eat (generate restaurant from google)
 take input from user and have them say ingredients they have (have list of ingredients, they prepare) and generate recipe from google 
