@@ -27,13 +27,13 @@ For more detail, click [here](https://docs.github.com/en/repositories/managing-y
 **Reference of the page**: [link](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)<br>
 <br>
 ### WIKIS ###
+
 **Purpose of WIKI**:
-1. 
-
-**What you can find in WIKI**:
-1. 
-
-
+1. section for hosting documents
+2. long-term goals for the project
+3. explain how to navigate the website
+4. provide additional documents on top of what is already included in README
+5. For our team, we will include our team practices in WIKI
 
 For more detail, click [here](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
 
