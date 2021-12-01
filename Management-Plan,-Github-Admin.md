@@ -18,9 +18,13 @@
 
 **Contributing Guidelines:**
 
-How have you started you GitHub project?  
+How have you started your GitHub project?  
+
+I started my Github Project with the same format as last trimester, especially with the Scrum Board, because that led us to successful deployments last trimester that we would like to continue.
 
 Did you create a .gitignore to avoid committing files that don't belong in version control?  Did you make sure NO .idea files are in your GitHub repository.
+
+Yes, I did the required steps such as preventing .idea fils in GitHub or other personal files.
 
 How do you manage commits to avoid problems?  
 
