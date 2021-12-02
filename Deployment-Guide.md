@@ -11,3 +11,5 @@ Using: AWS (Amazon Web Services, EC2) Elastic Beanstalk
 Cleanup
 * terminate our Elastic Beanstalk environment
    -- eb terminate flask-env
+
+*We will be deploying after every major change that is made, possible every 2 weeks. This may change depending on the circumstances. 
