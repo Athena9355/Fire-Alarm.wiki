@@ -3,4 +3,4 @@
 ### 2. Brainstorm ideas: [link](https://github.com/Athena9355/Fire-Alarm/wiki/Brainstorm)
 ### 3. Team Practices: [link](https://github.com/Athena9355/Fire-Alarm/wiki/Team-Practices)
 ### 3. Management Plan: [link](https://github.com/Athena9355/Fire-Alarm/wiki/Management-Plan,-Github-Admin)
-### 3. Deployment Guide: [link](https://github.com/Athena9355/Fire-Alarm/wiki/Deployment-Guide)
+### 4. Deployment Guide: [link](https://github.com/Athena9355/Fire-Alarm/wiki/Deployment-Guide)
