@@ -35,3 +35,16 @@ Yes, I have considered branching techniques with pull requests. It could serve a
 What actions will you  take this Trimester to get better at managing merge or commit problems?
 I will use my role as Github Admin to enforce procedures more strictly. I will be sure to talk to any team members who push before creating a pull request or simply disregard the change on other projects they make by pushing their own project. Ideally, we all are working on one or two files independently, and then after checking with each other, on Friday are able to push only the files that we've changed.
 
+
+*As a tangible I created a test branch and successfully created a pull request (and close it).  It really wasn't that hard so we should be ready to go as I instructed my team what to do
+
+
+**Company Policy:**
+Github Policy| Push Complete Time and create pull requests for your branch by Thursday at 5PM Verified by: Gaurish Gaur (I will merge by end of Thursday)
+Deploy Procedures for back| Deploy Time by _______ verified by Siya Dixit 
+Scrum Board Policy and Tangibles| Issues in review time by 2:20 Friday by Athena Wu
+Readme Creation| README timebox complete bt 2:20 Friday verified by 2:20 Friday by Athena Wu
+
+
+
+
