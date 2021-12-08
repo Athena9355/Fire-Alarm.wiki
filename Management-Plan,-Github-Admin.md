@@ -41,7 +41,7 @@ I will use my role as Github Admin to enforce procedures more strictly. I will b
 
 **Company Policy:**
 Github Policy| Push Complete Time and create pull requests for your branch by Thursday at 5PM Verified by: Gaurish Gaur (I will merge by end of Thursday)
-Deploy Procedures for back| Deploy Time by _______ verified by Siya Dixit 
+Deploy Procedures for back| Deploy Time by Friday before 9AM verified by Siya Dixit 
 Scrum Board Policy and Tangibles| Issues in review time by 2:20 Friday by Athena Wu
 Readme Creation| README timebox complete bt 2:20 Friday verified by 2:20 Friday by Athena Wu
 
