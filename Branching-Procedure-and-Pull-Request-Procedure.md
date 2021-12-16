@@ -1,1 +1,3 @@
-r
+### Branching Procedure
+
+Branches are essential for our project. Branches allow us all to autonomously work on the project and add to our parts without interfering with anybody else. As you may remember from last time, this will prevent many of the problems we had last trimester like issues in merging that required people to pull the entire project again from the start. So, please let's create branches, which are essentially the project at a time duplicated, but you are all in control of it and thus you are the only one who can make changes in that branches. As such, you are able to experiment as much as you want in that branch. Finally, a pull request allows us to merge each person's separate branch for that week and keep all the changes we do want that compliment each other and ignore all else. And once those new branches are closed, we simply create a new set of branches or the next week.
