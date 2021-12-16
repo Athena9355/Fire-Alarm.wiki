@@ -70,3 +70,6 @@ ubuntu@ip-172-31-4-121:~/Fire-Alarm$
 ...
 6. (homesite) ubuntu@ip-172-31-4-121:~/Fire-Alarm$ sudo systemctl restart homesite.service 
 (homesite) ubuntu@ip-172-31-4-121:~/Fire-Alarm$  
+
+## Tangibles
+[Tangibles](https://docs.google.com/document/d/1eJQdrUQ1Z_ZoNA61UE8a7qbrvs1DpBVBRNpsCAjnMEM/edit?usp=sharing)pBVBRNpsCAjnMEM/edit?usp=sharing
