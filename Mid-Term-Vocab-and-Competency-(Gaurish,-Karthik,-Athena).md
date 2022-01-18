@@ -5,19 +5,17 @@ Topics to Present
 
 |  Terms  | Definitions | Examples |
 | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-* Binary/Hexadecimal, Bit, Nibble, Byte
-* Data, Data Abstraction
-* Lossless/Lossy Compression
-* Metadata
-* Computer Network, Parallel/Distributed computing
-* Protocol, TCP/IP, HTTP, GET, POST
-* Library, Dependencies, Import
-* Web API, REST, FETCH, Async, Request, Response
-* Blueprints
-* MVC
-* Code Sequence, Procedures/Functions, Procedural Abstraction
-* OOP, Class, Attribute, Method, Object
-* CRUD
-* Sort, Search-Linear/Binary
+| Binary/Hexadecimal, Bit, Nibble, Byte  | Content Cell  | Content Cell  |
+| Data, Data Abstraction  | Content Cell  | Content Cell  |
+| Lossless/Lossy Compression  | Content Cell  | Content Cell  |
+| Metadata  | Content Cell  | Content Cell  |
+| Computer Network, Parallel/Distributed computing  | Content Cell  | Content Cell  |
+| Protocol, TCP/IP, HTTP, GET, POST  | Content Cell  | Content Cell  |
+| Library, Dependencies, Import  | Content Cell  | Content Cell  |
+| Web API, REST, FETCH, Async, Request, Response  | Content Cell  | Content Cell  |
+| Blueprints  | Content Cell  | Content Cell  |
+| MVC  | Content Cell  | Content Cell  |
+| Code Sequence, Procedures/Functions, Procedural Abstraction  | Content Cell  | Content Cell  |
+| OOP, Class, Attribute, Method, Object  | Content Cell  | Content Cell  |
+| CRUD  | Content Cell  | Content Cell  |
+| Sort, Search-Linear/Binary  | Content Cell  | Content Cell  |
