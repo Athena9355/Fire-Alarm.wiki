@@ -1,4 +1,12 @@
 Topics to Present
+
+
+
+
+|  Terms  | Definitions | Examples |
+| ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 * Binary/Hexadecimal, Bit, Nibble, Byte
 * Data, Data Abstraction
 * Lossless/Lossy Compression
