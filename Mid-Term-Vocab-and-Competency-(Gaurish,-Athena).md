@@ -12,7 +12,7 @@ Topics to Present
 | Computer Network, Parallel/Distributed computing  | Content Cell  | Content Cell  |
 | Protocol, TCP/IP, HTTP, GET, POST  | Content Cell  | Content Cell  |
 | Library, Dependencies, Import  | Content Cell  | Content Cell  |
-| Web API, REST, FETCH, Async, Request, Response  | Content Cell  | Content Cell  |
+| Web API, REST, FETCH, Async, Request, Response  | * Content Cell  | Content Cell  |
 | Blueprints  | Content Cell  | Content Cell  |
 | MVC  | Content Cell  | Content Cell  |
 | Code Sequence, Procedures/Functions, Procedural Abstraction  | Content Cell  | Content Cell  |
