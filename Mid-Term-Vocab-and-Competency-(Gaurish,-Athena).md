@@ -5,17 +5,17 @@ Topics to Present
 
 |  Terms  | Definitions | Examples |
 | ------------- | ------------- | ------------- |
-| Binary/Hexadecimal, Bit, Nibble, Byte  | Content Cell  | Content Cell  |
-| Data, Data Abstraction  | Content Cell  | Content Cell  |
-| Lossless/Lossy Compression  | Content Cell  | Content Cell  |
-| Metadata  | Content Cell  | Content Cell  |
-| Computer Network, Parallel/Distributed computing  | Content Cell  | Content Cell  |
-| Protocol, TCP/IP, HTTP, GET, POST  | Content Cell  | Content Cell  |
-| Library, Dependencies, Import  | Content Cell  | Content Cell  |
-| Web API, REST, FETCH, Async, Request, Response  | * Content Cell  | Content Cell  |
-| Blueprints  | Content Cell  | Content Cell  |
-| MVC  | Content Cell  | Content Cell  |
-| Code Sequence, Procedures/Functions, Procedural Abstraction  | Content Cell  | Content Cell  |
-| OOP, Class, Attribute, Method, Object  | Content Cell  | Content Cell  |
-| CRUD  | Content Cell  | Content Cell  |
-| Sort, Search-Linear/Binary  | Content Cell  | Content Cell  |
+| Binary/Hexadecimal, Bit, Nibble, Byte  | <ul><li>item1</li><li>item2</li></ul> | <ul><li>item1</li><li>item2</li></ul>  |
+| Data, Data Abstraction  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+| Lossless/Lossy Compression  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+| Metadata  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+| Computer Network, Parallel/Distributed computing  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+| Protocol, TCP/IP, HTTP, GET, POST  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+| Library, Dependencies, Import  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+| Web API, REST, FETCH, Async, Request, Response  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+| Blueprints  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+| MVC  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+| Code Sequence, Procedures/Functions, Procedural Abstraction  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+| OOP, Class, Attribute, Method, Object  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+| CRUD  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+| Sort, Search-Linear/Binary  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
