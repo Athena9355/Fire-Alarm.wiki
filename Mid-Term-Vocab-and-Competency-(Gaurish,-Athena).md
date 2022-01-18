@@ -5,7 +5,7 @@ Topics to Present
 
 |  Terms  | Definitions | Examples |
 | ------------- | ------------- | ------------- |
-| Binary/Hexadecimal, Bit, Nibble, Byte  | <ul><li>Binary: number system that uses only 0 and 1 to represent information</li><li>item2</li></ul> | <ul><li>item1</li><li>item2</li></ul>  |
+| Binary/Hexadecimal, Bit, Nibble, Byte  | <ul><li>Binary: number system that uses only 0 and 1 to represent information. The base of a binary system is 2.</li><li>Hexadecimal: base 16</li></li><li>Bit: smallest unit of storage. Stores either a 0 or a 1.</li><li>Nibble: a collection of 4 bits</li><li>Byte: a collection of 8 bits</li></ul> | <ul><li>item1</li><li>item2</li></ul>  |
 | Data, Data Abstraction  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 | Lossless/Lossy Compression  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 | Metadata  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
