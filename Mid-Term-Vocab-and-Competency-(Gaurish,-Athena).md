@@ -5,7 +5,7 @@ Topics to Present
 
 |  Terms  | Definitions | Examples |
 | ------------- | ------------- | ------------- |
-| Binary/Hexadecimal, Bit, Nibble, Byte  | <ul><li>item1</li><li>item2</li></ul> | <ul><li>item1</li><li>item2</li></ul>  |
+| Binary/Hexadecimal, Bit, Nibble, Byte  | <ul><li>Binary: number system that uses only 0 and 1 to represent information</li><li>item2</li></ul> | <ul><li>item1</li><li>item2</li></ul>  |
 | Data, Data Abstraction  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 | Lossless/Lossy Compression  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 | Metadata  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
