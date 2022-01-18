@@ -9,7 +9,7 @@ Topics to Present
 | Data, Data Abstraction  | <ul><li>Data: a form of stored information</li><li>Data abstraction: a reduction of data to a simplified representation. Example: lists</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 | Lossless/Lossy Compression  | <ul><li>Lossless Compression: a method of compressing data that allows the data to be fully recovered from the compressed data</li><li>Lossy Compression: a method of compressing data that discards some data from the original file; therefore, the original data cannot be fully recovered from the compressed data.</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 | Metadata  | <ul><li>Metadata: data that describes other data. E.g. the metadata of an image: author, size, resolution of the image</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
-| Computer Network, Parallel/Distributed computing  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+| Computer Network, Parallel/Distributed computing  | <ul><li>Computer network: </li><li>Parallel computing: </li><li>Distributed computing: </li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 | Protocol, TCP/IP, HTTP, GET, POST  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 | Library, Dependencies, Import  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 | Web API, REST, FETCH, Async, Request, Response  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
