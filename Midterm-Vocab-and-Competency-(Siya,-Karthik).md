@@ -10,15 +10,15 @@ List of tech terms required to show year-to-date competency
 * Blueprints
 * MVC
      * Model View Control, which explains how the three entities work together. 
-     Model 
+     * Model 
           * Handles the data
           * The Controller gets all of its data information from the Model
 
-     Controller 
+     * Controller 
           * Handles information between the model and the view
           * Deals with user handles
 
-     View 
+     * View 
           * Handles presenting the information
           * Front-end HTML Pages 
 
