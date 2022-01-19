@@ -19,6 +19,4 @@ Topics to Present
 | OOP, Class, Attribute, Method, Object  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 | CRUD  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 | Sort, Search-Linear/Binary  | <ul><li>Sort: Puts the different elements of a list into a certain order (i.e. ascending or descending)
-</li><li>Linear Search: Scans one item at a time, does not skip any lines or such. As such, increasing the number of elements also increases the search time
-</li><li>Binary Search: Cuts search in half because the middle element is checked to see if it’s greater or less than the search value and so only needs to be done on either half of the list. Input data needs to be sorted in this type of search, while it does not in a linear search.
-</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+</li><li>Linear Search: Scans one item at a time, does not skip any lines or such. As such, increasing the number of elements also increases the search time</li><li>Binary Search: Cuts search in half because the middle element is checked to see if it’s greater or less than the search value and so only needs to be done on either half of the list. Input data needs to be sorted in this type of search, while it does not in a linear search.</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
