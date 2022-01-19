@@ -23,6 +23,36 @@ Binary is a
           * Handles presenting the information
           * Front-end HTML Pages 
 
+Ex: Darkmode SCSS
+
+Model (SCSS Darkmode data)
+'''
+:root {
+  --color-page-background: #{$color-gray-dark};
+  --color-text: #{$color-black};
+  --color-border: #{$color-black};
+}
+.dark {
+  --color-page-background: #{$color-black};
+  --color-text: #{$color-white};
+  --color-border: #{$color-white};
+}
+'''
+
+Controller (query selector that matches page with darkmode css onclick)
+'''
+    document.querySelector('[data-switch-dark]').addEventListener('click', function() {
+        document.body.classList.toggle('dark');
+    });
+'''
+
+View (Dark mode Swith)
+'''
+<button class="switch" id="darklight" onclick="dark()" data-switch-dark>
+    Light
+</button>
+'''
+
 * Code Sequence, Procedures/Functions, Procedural Abstraction
 * OOP, Class, Attribute, Method, Object
 * CRUD
