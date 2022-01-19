@@ -26,7 +26,7 @@ Binary is a
 Ex: Darkmode SCSS
 
 Model (SCSS Darkmode data)
-'''
+```
 :root {
   --color-page-background: #{$color-gray-dark};
   --color-text: #{$color-black};
@@ -37,21 +37,21 @@ Model (SCSS Darkmode data)
   --color-text: #{$color-white};
   --color-border: #{$color-white};
 }
-'''
+```
 
 Controller (query selector that matches page with darkmode css onclick)
-'''
+```
     document.querySelector('[data-switch-dark]').addEventListener('click', function() {
         document.body.classList.toggle('dark');
     });
-'''
+```
 
 View (Dark mode Swith)
-'''
+```
 <button class="switch" id="darklight" onclick="dark()" data-switch-dark>
     Light
 </button>
-'''
+```
 
 * Code Sequence, Procedures/Functions, Procedural Abstraction
 * OOP, Class, Attribute, Method, Object
