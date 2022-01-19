@@ -1,5 +1,6 @@
 List of tech terms required to show year-to-date competency
-* Binary/Hexadecimal, Bit, Nibble, Byte
+* Binary/Hexadecimal, Bit, Nibble, Byte 
+Binary is a 
 * Data, Data Abstraction
 * Lossless/Lossy Compression
 * Metadata
