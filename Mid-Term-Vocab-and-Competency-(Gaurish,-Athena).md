@@ -11,7 +11,7 @@ Topics to Present
 | Metadata  | <ul><li>Metadata: data that describes other data. E.g. the metadata of an image: author, size, resolution of the image</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 | Computer Network, Parallel/Distributed computing  | <ul><li>Computer network: connecting of two or more computers to share information</li><li>Parallel computing: computational method that breaks programs into smaller sequences that operates in parallel (at the same time)</li><li>Distributed computing: contains multiple devices that run as a single system.</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 | Protocol, TCP/IP, HTTP, GET, POST  | <ul><li>Protocol: a set of procedure for transmitting data between devices</li><li>TCP: </li><li>IP: </li><li>HTTP: </li><li>GET: </li><li>POST: </li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
-| Library, Dependencies, Import  | <ul><li>item 1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+| Library, Dependencies, Import  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 | Web API, REST, FETCH, Async, Request, Response  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 | Blueprints  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 | MVC  | <ul><li>item1</li><li>item2</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
