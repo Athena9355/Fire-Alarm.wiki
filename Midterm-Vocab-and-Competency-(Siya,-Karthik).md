@@ -8,6 +8,31 @@ Binary is a
 * Protocol, TCP/IP, HTTP, GET, POST
 * Library, Dependencies, Import
 * Web API, REST, FETCH, Async, Request, Response
+     * API - Application Programming Interface
+     * Fetch - Used to pull a server, library, or data and load the information on to your page.
+     * Async
+          * The function operates asynchronously via event loop
+          * It uses an implicit Promise to return the result
+Example: API using Fetch as an async-await function 
+```
+    async function getLatestCOVID19Data()
+    {
+        await fetch("https://covid-193.p.rapidapi.com/statistics", {
+            "method": "GET",
+            "headers": {
+                "x-rapidapi-host": "covid-193.p.rapidapi.com",
+                "x-rapidapi-key": "9fb1283360mshedc514375b603d6p156a26jsna7cd4ca5744a"
+            }
+        })
+            .then(response => response.json())
+            .then(response => {
+                console.log("COVID 19 API object:");
+                console.log(response);
+                console.log("\n");
+```
+
+
+
 * Blueprints
 * MVC
      * Model View Control, which explains how the three entities work together. 
