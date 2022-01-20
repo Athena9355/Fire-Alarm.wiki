@@ -54,7 +54,10 @@ from flask import Blueprint, render_template, request, url_for, redirect, jsonif
 **GET and POST:**
 - **Get:** Requests data from the server
 - **Post:** Submits data into the server 
-- **Ex:** [main.py](https://github.com/Tyler929/WalkieTalkies/blob/main/main.py#L65)
+
+```
+@app.route('/katie', methods=['GET', 'POST'])
+```
 
 **Import:** Importing allows references to external code or libraries, which makes coding much easier.
 ```
@@ -66,7 +69,7 @@ def get_numberfact(english_test):
 
 
 # Web API, REST, FETCH, Async, Request, Response
-**API:** Application Program Interface, more specifically a web API is one that is accessed over the internet by HTTP. It’s similar to a library in the fact that it is technically stored externally in a different location, but different in that it requires a connection to use it, whereas if the library is already installed, the program should be able to run it. One example of this is rapidapi APIs. In this example specifically, it grabs it from the “url = https://trivia-by-api-ninjas.p.rapidapi.com/v1/trivia” part and has parameters afterwards to set up the rest of the API for the person to use on their website before returning it to the frontend HTML page.
+**API:** Application Program Interface, more specifically a web API is one that is accessed over the internet by HTTP. It’s similar to a library in the fact that it is technically stored externally in a different location, but different in that it requires a connection to use it, whereas if the library is already installed, the program should be able to run it. One example of this is rapidapi APIs. In this example specifically, it grabs it from the API in the below part and has parameters afterwards to set up the rest of the API for the person to use on their website before returning it to the frontend HTML page.
 
 ```
   url = "https://trivia-by-api-ninjas.p.rapidapi.com/v1/trivia"
