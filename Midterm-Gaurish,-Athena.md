@@ -20,7 +20,7 @@
 </tr>
 <tr>
 <td> Lossless/Lossy Compression </td>
-<td> column 2 </td>
+<td> <ul><li>Lossless Compression: a method of compressing data that allows the data to be fully recovered from the compressed data</li><li>Lossy Compression: a method of compressing data that discards some data from the original file; therefore, the original data cannot be fully recovered from the compressed data.</li></ul> </td>
 <td> column 3 </td> 
 </td>
 </tr>
