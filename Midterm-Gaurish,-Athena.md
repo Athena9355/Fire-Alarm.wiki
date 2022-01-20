@@ -14,7 +14,19 @@
 <tr>
 <td> Data, Data Abstraction </td>
 <td> <ul><li>Data: a form of stored information</li><li>Data abstraction: a reduction of data to a simplified representation. Example: lists</li></ul> </td>
-<td> column 3 </td> 
+<td> 
+
+```
+if __name__ == "__main__":
+    candidate = ["hello", "race car"]
+    for word in candidate:
+        palindrome = Palindrome(word)
+        print(word)
+        print(palindrome.analysis)
+        print(palindrome.isPalindrome)
+```
+
+</td> 
 </td>
 </tr>
 </tr>
