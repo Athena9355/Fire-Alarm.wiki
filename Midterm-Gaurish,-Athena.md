@@ -4,14 +4,16 @@
 </tr>
 <tr>
 <td> Binary/Hexadecimal, Bit, Nibble, Byte </td>
-<td> column 2 </td>
+<td> 
+<ul><li>Binary: number system that uses only 0 and 1 to represent information. The base of a binary system is 2.</li><li>Hexadecimal: base 16</li></li><li>Bit: smallest unit of storage. Stores either a 0 or a 1.</li><li>Nibble: a collection of 4 bits</li><li>Byte: a collection of 8 bits</li></ul>
+</td>
 <td> column 3 </td> 
 </td>
 </tr>
 </tr>
 <tr>
 <td> Data, Data Abstraction </td>
-<td> column 2 </td>
+<td> <ul><li>Data: a form of stored information</li><li>Data abstraction: a reduction of data to a simplified representation. Example: lists</li></ul> </td>
 <td> column 3 </td> 
 </td>
 </tr>
