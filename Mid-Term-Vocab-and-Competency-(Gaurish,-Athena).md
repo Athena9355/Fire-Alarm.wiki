@@ -84,6 +84,12 @@ def image_data(path=Path("static/assets/"), img_list=None):  # path of static im
 | ------------- | ------------- |
 | Computer Network, Parallel/Distributed computing  | <ul><li>Computer network: connecting of two or more computers to share information</li><li>Parallel computing: computational method that breaks programs into smaller sequences that operates in parallel (at the same time)</li><li>Distributed computing: contains multiple devices that run as a single system.</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 
+```
+Computer Network: When we zoom together as a class and PUSD wifi sort of connects our computers.
+Parallel Computing: The parts of like-new computers that will have several different parts, cores, and processors that work together.
+Distributed computing:If we needed more than one device like bitcoin mining
+```
+
 |  Terms  | Definitions |
 | ------------- | ------------- |
 | Protocol, TCP/IP, HTTP, GET, POST  | <ul><li>Protocol: a set of procedure for transmitting data between devices</li><li>TCP: transmission control protocol. defines how to establish and maintain a network conversation</li><li>IP: internet protocol. a number given to every device that is connected to the internet</li><li>HTTP: HyperText Transfer Protocol. standard protocol used to exchange files on the internet. </li><li>GET: is a HTTP method. GET is used to request data from a specific source</li><li>POST: POST is a HTTP method. POST is used to send data to a server</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
