@@ -69,7 +69,28 @@ This code is from the Palindrome test extra credit. The list of words that are b
 <tr>
 <td> Web API, REST, FETCH, Async, Request, Response </td>
 <td> <ul><li>Web API: an interface that has a set of functions that allows programmers to access specific data of an application.</li><li>REST: aka REST API, RESTful API. an architectural style for an API that uses HTTP requests to access and use data.  </li><li>FETCH: provides a JavaScript interface for accessing and manipulating parts of the HTTP pipeline</li><li>Async API: application programming interfaces that return data for requests either immediately or at a later time</li><li>Request: receiving/requesting information from the server by the client application (e.g. mobile phone) </li><li>Response: the response of the API</li><li>In short, the user interface requests API for data and then the API passes a response to the user.</li></ul> </td>
-<td> column 3 </td> 
+<td>
+
+```import requests
+
+def get_word(input_word):
+    input_word = str(input_word)
+    url = "https://dictionary-by-api-ninjas.p.rapidapi.com/v1/dictionary"
+
+    querystring = {"word": input_word}
+
+    headers = {
+        'x-rapidapi-host': "dictionary-by-api-ninjas.p.rapidapi.com",
+        'x-rapidapi-key': "53c0bdc20bmshd40bff3eddbed53p11401djsn6beee195a713"
+    }
+
+    response = requests.request("GET", url, headers=headers, params=querystring)
+
+    return response.text
+```
+
+This is an example WebAPI that allows the programmers (us) to pull the corresponding data from the website from the user's input and display the output in HTML form.
+</td> 
 </td>
 </tr>
 </tr>
