@@ -129,6 +129,9 @@ class Palindrome:
 * **CRUD**
      * Create, Read, Update, and Delete
           - Create: New data being added to the database
+          - Read: See all the database
+          - Update: Change information in data
+          - Delete: Remove certain data with values to identify it 
 ```
 # CRUD create/add
 @app_crud.route('/create/', methods=["POST"])
@@ -143,7 +146,7 @@ def create():
         po.create()
     return redirect(url_for('crud.crud'))
 ```
-          - Read: See all the database
+
 ```
 # CRUD read
 @app_crud.route('/read/', methods=["POST"])
@@ -157,7 +160,7 @@ def read():
             table = [po.read()]  # placed in list for easier/consistent use within HTML
     return render_template("crud.html", table=table)
 ```
-          - Update: Change information in data
+
 ```
 # CRUD update
 @app_crud.route('/update/', methods=["POST"])
@@ -171,7 +174,7 @@ def update():
             po.update(name)
     return redirect(url_for('crud.crud'))
 ```
-          - Delete: Remove certain data with values to identify it 
+          
 ```
 # CRUD delete
 @app_crud.route('/delete/', methods=["POST"])
