@@ -3,23 +3,128 @@ Topics to Present
 
 
 
-|  Terms  | Definitions | Examples |
-| ------------- | ------------- | ------------- |
-| Binary/Hexadecimal, Bit, Nibble, Byte  | <ul><li>Binary: number system that uses only 0 and 1 to represent information. The base of a binary system is 2.</li><li>Hexadecimal: base 16</li></li><li>Bit: smallest unit of storage. Stores either a 0 or a 1.</li><li>Nibble: a collection of 4 bits</li><li>Byte: a collection of 8 bits</li></ul> | <ul><li>item1</li><li>item2</li></ul>  |
-| Data, Data Abstraction  | <ul><li>Data: a form of stored information</li><li>Data abstraction: a reduction of data to a simplified representation. Example: lists</li></ul>  |  |
+|  Terms  | Definitions | 
+| ------------- | ------------- | 
+| Binary/Hexadecimal, Bit, Nibble, Byte  | <ul><li>Binary: number system that uses only 0 and 1 to represent information. The base of a binary system is 2.</li><li>Hexadecimal: base 16</li></li><li>Bit: smallest unit of storage. Stores either a 0 or a 1.</li><li>Nibble: a collection of 4 bits</li><li>Byte: a collection of 8 bits</li></ul> | 
+
+```Binary/Hexadecimal
+        function add(n) {
+            let binary = getBits();
+            // convert to decimal and do math
+            let decimal = parseInt(binary, 2);
+            if (n > 0) {  // PLUS
+                decimal = MAX === decimal ? 0 : decimal += n; // OVERFLOW or PLUS
+            } else  {     // MINUS
+                decimal = 0 === decimal ? MAX : decimal += n; // OVERFLOW or MINUS
+            }
+            // convert the result back to binary
+            binary = decimal_2_base(decimal, 2);
+            // update conversions
+            setConversions(binary);
+            // update bits
+            for (let i = 0; i < binary.length; i++) {
+                let digit = binary.substr(i, 1);
+                document.getElementById('digit' + i).value = digit;
+                if (digit === "1") {
+                    document.getElementById('bulb' + i).src = "https://toppng.com/uploads/preview/ios-emoji-electric-light-bulb-11536089423qhg73fkoau.png";
+                    document.getElementById('butt' + i).innerHTML = "Turn Off";
+                } else {
+                    document.getElementById('bulb' + i).src = "https://www.pngfind.com/pngs/m/108-1081118_free-png-download-transparent-light-bulb-clipart-png.png";
+                    document.getElementById('butt' + i).innerHTML = "Turn On";
+                }
+            }
+        }
+```
+|  Terms  | Definitions |
+| ------------- | ------------- | 
+| Data, Data Abstraction  | <ul><li>Data: a form of stored information</li><li>Data abstraction: a reduction of data to a simplified representation. Example: lists</li></ul>  | 
+
+```Lists
+ var arr = ["Yummy Sushi", "Manna Korean BBQ",
+            "China Max", "Pho Ca Dao & Grill", "Saigon on Fifth",
+            "Amarin Thai Restaurant", "Spices Thai Cafe", "PB Sushi",
+            "Full Moon Sushi & Kitchen Bar","The Joint",
+            "Saiko Sushi", "Mizu", "Lotus Thai Cuisine", "Sushi Mori", "P.F. Chang's", "Alvaro's Mexican Food", "Turmeric Thai Kitchen",
+            "Dumpling Inn", "Shiku",
+            "Azuki Sushi", "Swaddee Thai Restaurant", "Din Tai Fung",
+            "Sushi Deli 2 Restaurant", "Nobu San Diego", "Nobu San Diego",
+            "Nobu San Diego","Harney Sushi"];
+```
+|  Terms  | Definitions |
+| ------------- | ------------- |
 | Lossless/Lossy Compression  | <ul><li>Lossless Compression: a method of compressing data that allows the data to be fully recovered from the compressed data</li><li>Lossy Compression: a method of compressing data that discards some data from the original file; therefore, the original data cannot be fully recovered from the compressed data.</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+
+```Lossless/ly
+
+Lossless: ZIP file (.zip) & GNU tool (.gzip)
+Lossly: TIFF (.tiff), GIF (.gif), and PNG (.png) files
+
+```
+
+|  Terms  | Definitions |
+| ------------- | ------------- |
 | Metadata  | <ul><li>Metadata: data that describes other data. E.g. the metadata of an image: author, size, resolution of the image</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+
+```Metadata
+
+def image_data(path=Path("static/assets/"), img_list=None):  # path of static images is defaulted
+    if img_list is None:  # color_dict is defined with defaults
+        img_list = [
+            {'source': "lovethispic.com", 'label': "Light Bulbs with Fence by name-of-author",
+             'file': "35108-Pretty-Halloween-Bokeh.jpg",},
+            {'source': "google.com", 'label': "Dark Nature", 'file': "Darknature6.jpg"},
+             {'source': "google.com", 'label': "Rose", 'file': "rose.jpg"},
+             {'source': "nature.jpg", 'label': "Nature", 'file': "nature.jpg"},
+             {'source': "unsplash.com", 'label': "Flowers", 'file': "flowers.jpg"},
+             {'source': "iconsdb.com", 'label': "White square", 'file': "white-square-16.png"},
+        ]
+
+```
+|  Terms  | Definitions |
+| ------------- | ------------- |
 | Computer Network, Parallel/Distributed computing  | <ul><li>Computer network: connecting of two or more computers to share information</li><li>Parallel computing: computational method that breaks programs into smaller sequences that operates in parallel (at the same time)</li><li>Distributed computing: contains multiple devices that run as a single system.</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+
+|  Terms  | Definitions |
+| ------------- | ------------- |
 | Protocol, TCP/IP, HTTP, GET, POST  | <ul><li>Protocol: a set of procedure for transmitting data between devices</li><li>TCP: transmission control protocol. defines how to establish and maintain a network conversation</li><li>IP: internet protocol. a number given to every device that is connected to the internet</li><li>HTTP: HyperText Transfer Protocol. standard protocol used to exchange files on the internet. </li><li>GET: is a HTTP method. GET is used to request data from a specific source</li><li>POST: POST is a HTTP method. POST is used to send data to a server</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+
+|  Terms  | Definitions |
+| ------------- | ------------- |
 | Library, Dependencies, Import  | <ul><li>Library: a set of pre-written code, collection of files</li><li>Dependencies: describes the relationship between activities & specifies the order in which the activities need to be performed</li><li>Import: To convert a file into the required format required by the application.</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+
+|  Terms  | Definitions |
+| ------------- | ------------- |
 | Web API, REST, FETCH, Async, Request, Response  | <ul><li>Web API: an interface that has a set of functions that allows programmers to access specific data of an application.</li><li>REST: aka REST API, RESTful API. an architectural style for an API that uses HTTP requests to access and use data.  </li><li>FETCH: provides a JavaScript interface for accessing and manipulating parts of the HTTP pipeline</li><li>Async API: application programming interfaces that return data for requests either immediately or at a later time</li><li>Request: receiving/requesting information from the server by the client application (e.g. mobile phone) </li><li>Response: the response of the API</li><li>In short, the user interface requests API for data and then the API passes a response to the user.</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+
+|  Terms  | Definitions |
+| ------------- | ------------- |
 | Blueprints  | <ul><li>Blueprints: a high-level, general plan used in the development process of software</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+
+|  Terms  | Definitions |
+| ------------- | ------------- |
 | MVC  | <ul><li>MVC: stands for model view controller. is a design pattern for relating user interface with underlying data models. The model holds data, the view displays data in a web page, and the controller holds the main logic. </li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+
+|  Terms  | Definitions |
+| ------------- | ------------- |
 | Code Sequence, Procedures/Functions, Procedural Abstraction  | <ul><li>Code Sequence: Order commands that are executed by a computer. Tasks are carried out in multiple sequential steps. This often means going from top to bottom and line by line as the code is read.</li><li>Procedures: A small section of a program that performs a specific task. This greatly simplifies code, making it easier for others to find errors in your programs. This is because it can be repeatedly used in the program. </li><li>Functions: Functions are sections of code designed for a specific task. They usually take in data, process it, and return a result.  </li><li>Procedural Abstraction: Procedures generalized by having variable parameters. Essentially, we as users give the specifications for what we want procedures to be carried out. </li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+
+|  Terms  | Definitions |
+| ------------- | ------------- |
 | OOP, Class, Attribute, Method, Object  | <ul><li>OOP: Object-Oriented programming is a way that organizes the design of the software to be around data and objects rather than expressly functions and logic. Objects are data fields with unique characteristics.</li><li>Class: Written, defined structure to, ultimately, create an object for OOP. Class is, therefore, a code template for creating objects, giving initial values, and implementing behavior. Template definition of the method and variable particular to that object.</li><li>Attribute: Changeable attribute and component of the program that is interchanged for diff values. Therefore, defines a property of an object/element.</li><li>Method: The distinct logic sequence surrounding OOP.  A programmed procedure that’s part of the class and, as such, included in objects of that class</li><li>Object: Can have more than one method. But, at its core, is an abstract data type with elements of inheritance in some cases. Unlike code and data, OOS is based on integrating the two with the idea of the “object.”</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
-| CRUD  | <ul><li>Crud is Create, Read, Update, and Delete. These 4 terms are emblematic of the basic processes needed in a persistent storage application mechanism. Basically, it’s able to store data even when the device is powered off.</li></ul>  | <ul><li> ```CRUD app_crud = Blueprint('crud', __name__,
+
+|  Terms  | Definitions |
+| ------------- | ------------- |
+| CRUD  | <ul><li>Crud is Create, Read, Update, and Delete. These 4 terms are emblematic of the basic processes needed in a persistent storage application mechanism. Basically, it’s able to store data even when the device is powered off.</li></ul>  | <ul> ```CRUD  ```</ul>  |
+
+
+```CRUD
+app_crud = Blueprint('crud', __name__,
                      url_prefix='/crud',
                      template_folder='templates/crud/',
                      static_folder='static',
-                     static_url_path='assets') ``` </li><li>item2</li></ul>  |
+                     static_url_path='assets')
+
+```
+|  Terms  | Definitions |
+| ------------- | ------------- |
 | Sort, Search-Linear/Binary  | <ul><li>Sort: Puts the different elements of a list into a certain order (i.e. ascending or descending)</li><li>Linear Search: Scans one item at a time, does not skip any lines or such. As such, increasing the number of elements also increases the search time</li><li>Binary Search: Cuts search in half because the middle element is checked to see if it’s greater or less than the search value and so only needs to be done on either half of the list. Input data needs to be sorted in this type of search, while it does not in a linear search.</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
