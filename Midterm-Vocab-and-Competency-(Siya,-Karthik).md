@@ -80,5 +80,11 @@ View (Dark mode Swith)
 
 * Code Sequence, Procedures/Functions, Procedural Abstraction
 * OOP, Class, Attribute, Method, Object
+     * Object Oriented Programming
+     * Class - Design where everything is defined
+     * Object - an instance of a class
+     * Attribute - a variable stored in a class
+     * Method - a function stored in a class
+
 * CRUD
 * Sort, Search-Linear/Binary
