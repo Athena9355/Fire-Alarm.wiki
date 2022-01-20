@@ -50,6 +50,19 @@ Topics to Present
             "Sushi Deli 2 Restaurant", "Nobu San Diego", "Nobu San Diego",
             "Nobu San Diego","Harney Sushi"];
 ```
+
+```
+if __name__ == "__main__":
+    candidate = ["hello", "race car"]
+    for word in candidate:
+        palindrome = Palindrome(word)
+        print(word)
+        print(palindrome.analysis)
+        print(palindrome.isPalindrome)
+```
+
+This code is from the Palindrome test extra credit. The list of words that are being tested are made into a list called candidate. The code that comes after runs every element in the list through the for loop. This is an example of data abstraction because instead of having the same code copied with a different candidate to test both candidates, list provides a simplified representation for both words.
+
 |  Terms  | Definitions |
 | ------------- | ------------- |
 | Lossless/Lossy Compression  | <ul><li>Lossless Compression: a method of compressing data that allows the data to be fully recovered from the compressed data</li><li>Lossy Compression: a method of compressing data that discards some data from the original file; therefore, the original data cannot be fully recovered from the compressed data.</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
@@ -80,6 +93,20 @@ def image_data(path=Path("static/assets/"), img_list=None):  # path of static im
         ]
 
 ```
+
+```
+{% for image in images %}
+                    <tr>
+                        <td>
+                            <div>{{image.label}}
+                                <meta name="viewport" content="width=device-width, initial-scale=1">
+
+                                </head>
+                            </div>
+```
+In the RGB lab, the code from above codes for the display of the metadata of the images. 
+
+
 |  Terms  | Definitions |
 | ------------- | ------------- |
 | Computer Network, Parallel/Distributed computing  | <ul><li>Computer network: connecting of two or more computers to share information</li><li>Parallel computing: computational method that breaks programs into smaller sequences that operates in parallel (at the same time)</li><li>Distributed computing: contains multiple devices that run as a single system.</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
@@ -124,6 +151,15 @@ import requests
 import json
 
 ```
+
+```
+from flask import Blueprint, render_template, request, url_for, redirect, jsonify, make_response
+from flask_restful import Api, Resource
+import requests
+from crud.model import Users
+```
+
+
 |  Terms  | Definitions |
 | ------------- | ------------- |
 | Web API, REST, FETCH, Async, Request, Response  | <ul><li>Web API: an interface that has a set of functions that allows programmers to access specific data of an application.</li><li>REST: aka REST API, RESTful API. an architectural style for an API that uses HTTP requests to access and use data.  </li><li>FETCH: provides a JavaScript interface for accessing and manipulating parts of the HTTP pipeline</li><li>Async API: application programming interfaces that return data for requests either immediately or at a later time</li><li>Request: receiving/requesting information from the server by the client application (e.g. mobile phone) </li><li>Response: the response of the API</li><li>In short, the user interface requests API for data and then the API passes a response to the user.</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
@@ -200,6 +236,22 @@ def crud():
     </script>
 ```
 
+```        
+function drawSnakePart(snakePart) { /*draws the new boxes of snake, i.e. parts of snake*/
+
+        snakeboard_ctx.fillStyle = snake_col; /*color of new part is the same as snake_col defined before*/
+
+        snakeboard_ctx.strokestyle = snake_border; /*color of the border of new part is the same as snake_border defined before*/
+
+        snakeboard_ctx.fillRect(snakePart.x, snakePart.y, 10, 10);
+        /*fills in the new part with color + locate the color of the new part to the end of the snake*/
+
+        snakeboard_ctx.strokeRect(snakePart.x, snakePart.y, 10, 10);
+        /*draws a border aroudn the new part + locate the border to the end of the snake */
+    }
+```
+
+Under snakegame.html, the functions drawSnakePart draws boxes, color the boxes, and align them in a line. The function drawSnakePart is later called and reused in other parts of the code.
 
 |  Terms  | Definitions |
 | ------------- | ------------- |
