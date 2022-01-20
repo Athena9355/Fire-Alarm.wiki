@@ -1,34 +1,105 @@
 <table>
 <tr>
-<td> Status </td> <td> Response </td> <td>
+<td> Terms </td> <td> Definitions </td> <td> Examples </td>
 </tr>
 <tr>
-<td> 200 </td>
-<td>
-
-^ Extra blank line above!
-```json
-json
-{
-    "id": 10,
-    "username": "alanpartridge",
-    "email": "alan@alan.com",
-    "password_hash": "$2a$10$uhUIUmVWVnrBWx9rrDWhS.CPCWCZsyqqa8./whhfzBZydX7yvahHS",
-    "password_salt": "$2a$10$uhUIUmVWVnrBWx9rrDWhS.",
-    "created_at": "2015-02-14T20:45:26.433Z",
-    "updated_at": "2015-02-14T20:45:26.540Z"
-}
-```
-V Extra blank line below!
-
+<td> Binary/Hexadecimal, Bit, Nibble, Byte </td>
+<td> column 2 </td>
+<td> column 3 </td> 
 </td>
+</tr>
 </tr>
 <tr>
-<td> 400 </td>
-<td>
-
-**Markdown** _here_. (Blank lines needed before and after!)
-
+<td> Data, Data Abstraction </td>
+<td> column 2 </td>
+<td> column 3 </td> 
 </td>
 </tr>
+</tr>
+<tr>
+<td> Lossless/Lossy Compression </td>
+<td> column 2 </td>
+<td> column 3 </td> 
+</td>
+</tr>
+</tr>
+<tr>
+<td> Metadata </td>
+<td> column 2 </td>
+<td> column 3 </td> 
+</td>
+</tr>
+</tr>
+<tr>
+<td> Computer Network, Parallel/Distributed computing </td>
+<td> column 2 </td>
+<td> column 3 </td> 
+</td>
+</tr>
+</tr>
+<tr>
+<td> Protocol, TCP/IP, HTTP, GET, POST </td>
+<td> column 2 </td>
+<td> column 3 </td> 
+</td>
+</tr>
+</tr>
+<tr>
+<td> Library, Dependencies, Import </td>
+<td> column 2 </td>
+<td> column 3 </td> 
+</td>
+</tr>
+</tr>
+<tr>
+<td> Web API, REST, FETCH, Async, Request, Response </td>
+<td> column 2 </td>
+<td> column 3 </td> 
+</td>
+</tr>
+</tr>
+<tr>
+<td> Blueprints </td>
+<td> column 2 </td>
+<td> column 3 </td> 
+</td>
+</tr>
+</tr>
+<tr>
+<td> MVC </td>
+<td> column 2 </td>
+<td> column 3 </td> 
+</td>
+</tr>
+</tr>
+<tr>
+<td> Code Sequence, Procedures/Functions, Procedural Abstraction </td>
+<td> column 2 </td>
+<td> column 3 </td> 
+</td>
+</tr>
+</tr>
+<tr>
+<td> OOP, Class, Attribute, Method, Object </td>
+<td> column 2 </td>
+<td> column 3 </td> 
+</td>
+</tr>
+</tr>
+<tr>
+<td> CRUD </td>
+<td> column 2 </td>
+<td> column 3 </td> 
+</td>
+</tr>
+</tr>
+<tr>
+<td> Sort, Search-Linear/Binary </td>
+<td> column 2 </td>
+<td> column 3 </td> 
+</td>
+</tr>
+</tr>
+
+
 </table>
