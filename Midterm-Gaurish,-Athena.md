@@ -62,7 +62,17 @@ This code is from the Palindrome test extra credit. The list of words that are b
 <tr>
 <td> Library, Dependencies, Import </td>
 <td> <ul><li>Library: a set of pre-written code, collection of files</li><li>Dependencies: describes the relationship between activities & specifies the order in which the activities need to be performed</li><li>Import: To convert a file into the required format required by the application.</li></ul> </td>
-<td> column 3 </td> 
+<td>
+
+```
+from flask import Blueprint, render_template, request, url_for, redirect, jsonify, make_response
+from flask_restful import Api, Resource
+import requests
+from crud.model import Users
+```
+
+in app_crud.py, 
+</td> 
 </td>
 </tr>
 </tr>
@@ -96,7 +106,7 @@ This is an example WebAPI that allows the programmers (us) to pull the correspon
 </tr>
 <tr>
 <td> Blueprints </td>
-<td> <ul><li>Blueprints: a high-level, general plan used in the development process of software</li></ul> </td>
+<td> <ul><li>Blueprints: a collection of routes and other app-related functions that can be registered on a real application later</li></ul> </td>
 <td> column 3 </td> 
 </td>
 </tr>
