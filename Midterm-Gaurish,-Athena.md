@@ -120,8 +120,27 @@ This is an example WebAPI that allows the programmers (us) to pull the correspon
 </tr>
 <tr>
 <td> Code Sequence, Procedures/Functions, Procedural Abstraction </td>
-<td> <ul><li>Code Sequence: </li><li>Procedures: </li><li>Functions: </li><li>Procedural Abstraction: </li></ul> </td>
-<td> column 3 </td> 
+<td> <ul><li>Code Sequence: the sequence of code. can affect </li><li>Procedures: a section of a program that performs a specific task</li><li>Functions: a block of code that is used to perform a single action. Functions can later be called and reused. </li><li>Procedural Abstraction: knowing the function of a procedure without knowing exactly how it performs the function. </li></ul> </td>
+<td>
+Example of Function:
+
+```        
+function drawSnakePart(snakePart) { /*draws the new boxes of snake, i.e. parts of snake*/
+
+        snakeboard_ctx.fillStyle = snake_col; /*color of new part is the same as snake_col defined before*/
+
+        snakeboard_ctx.strokestyle = snake_border; /*color of the border of new part is the same as snake_border defined before*/
+
+        snakeboard_ctx.fillRect(snakePart.x, snakePart.y, 10, 10);
+        /*fills in the new part with color + locate the color of the new part to the end of the snake*/
+
+        snakeboard_ctx.strokeRect(snakePart.x, snakePart.y, 10, 10);
+        /*draws a border aroudn the new part + locate the border to the end of the snake */
+    }
+```
+
+Under snakegame.html, the functions drawSnakePart draws boxes, color the boxes, and align them in a line. The function drawSnakePart is later called and reused in other parts of the code.
+</td> 
 </td>
 </tr>
 </tr>
