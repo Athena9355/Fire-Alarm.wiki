@@ -48,56 +48,56 @@
 </tr>
 <tr>
 <td> Library, Dependencies, Import </td>
-<td> column 2 </td>
+<td> <ul><li>Library: a set of pre-written code, collection of files</li><li>Dependencies: describes the relationship between activities & specifies the order in which the activities need to be performed</li><li>Import: To convert a file into the required format required by the application.</li></ul> </td>
 <td> column 3 </td> 
 </td>
 </tr>
 </tr>
 <tr>
 <td> Web API, REST, FETCH, Async, Request, Response </td>
-<td> column 2 </td>
+<td> <ul><li>Web API: an interface that has a set of functions that allows programmers to access specific data of an application.</li><li>REST: aka REST API, RESTful API. an architectural style for an API that uses HTTP requests to access and use data.  </li><li>FETCH: provides a JavaScript interface for accessing and manipulating parts of the HTTP pipeline</li><li>Async API: application programming interfaces that return data for requests either immediately or at a later time</li><li>Request: receiving/requesting information from the server by the client application (e.g. mobile phone) </li><li>Response: the response of the API</li><li>In short, the user interface requests API for data and then the API passes a response to the user.</li></ul> </td>
 <td> column 3 </td> 
 </td>
 </tr>
 </tr>
 <tr>
 <td> Blueprints </td>
-<td> column 2 </td>
+<td> <ul><li>Blueprints: a high-level, general plan used in the development process of software</li></ul> </td>
 <td> column 3 </td> 
 </td>
 </tr>
 </tr>
 <tr>
 <td> MVC </td>
-<td> column 2 </td>
+<td> <ul><li>MVC: stands for model view controller. is a design pattern for relating user interface with underlying data models. The model holds data, the view displays data in a web page, and the controller holds the main logic. </li></ul> </td>
 <td> column 3 </td> 
 </td>
 </tr>
 </tr>
 <tr>
 <td> Code Sequence, Procedures/Functions, Procedural Abstraction </td>
-<td> column 2 </td>
+<td> <ul><li>Code Sequence: </li><li>Procedures: </li><li>Functions: </li><li>Procedural Abstraction: </li></ul> </td>
 <td> column 3 </td> 
 </td>
 </tr>
 </tr>
 <tr>
 <td> OOP, Class, Attribute, Method, Object </td>
-<td> column 2 </td>
+<td> <ul><li>OOP: Object-Oriented programming is a way that organizes the design of the software to be around data and objects rather than expressly functions and logic. Objects are data fields with unique characteristics.</li><li>Class: Written, defined structure to, ultimately, create an object for OOP. Class is, therefore, a code template for creating objects, giving initial values, and implementing behavior. Template definition of the method and variable particular to that object.</li><li>Attribute: Changeable attribute and component of the program that is interchanged for diff values. Therefore, defines a property of an object/element.</li><li>Method: The distinct logic sequence surrounding OOP.  A programmed procedure that’s part of the class and, as such, included in objects of that class</li><li>Object: Can have more than one method. But, at its core, is an abstract data type with elements of inheritance in some cases. Unlike code and data, OOS is based on integrating the two with the idea of the “object.”</li></ul> </td>
 <td> column 3 </td> 
 </td>
 </tr>
 </tr>
 <tr>
 <td> CRUD </td>
-<td> column 2 </td>
+<td> <ul><li>Crud is Create, Read, Update, and Delete. These 4 terms are emblematic of the basic processes needed in a persistent storage application mechanism. Basically, it’s able to store data even when the device is powered off.</li></ul> </td>
 <td> column 3 </td> 
 </td>
 </tr>
 </tr>
 <tr>
 <td> Sort, Search-Linear/Binary </td>
-<td> column 2 </td>
+<td> <ul><li>Sort: Puts the different elements of a list into a certain order (i.e. ascending or descending)</li><li>Linear Search: Scans one item at a time, does not skip any lines or such. As such, increasing the number of elements also increases the search time</li><li>Binary Search: Cuts search in half because the middle element is checked to see if it’s greater or less than the search value and so only needs to be done on either half of the list. Input data needs to be sorted in this type of search, while it does not in a linear search.</li></ul> </td>
 <td> column 3 </td> 
 </td>
 </tr>
