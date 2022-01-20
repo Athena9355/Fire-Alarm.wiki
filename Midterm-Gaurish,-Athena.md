@@ -26,6 +26,7 @@ if __name__ == "__main__":
         print(palindrome.isPalindrome)
 ```
 
+This code is from the Palindrome test extra credit. The list of words that are being tested are made into a list called candidate. The code that comes after runs every element in the list through the for loop. This is an example of data abstraction because instead of having the same code copied with a different candidate to test both candidates, list provides a simplified representation for both words.
 </td> 
 </td>
 </tr>
