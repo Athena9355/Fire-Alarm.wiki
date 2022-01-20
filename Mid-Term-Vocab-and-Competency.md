@@ -9,9 +9,9 @@
 **Data, Data Abstraction:** Reduces complexity, hides unnecessary details and helps us focus on the main idea.
 
 # Lossless/Lossy Compression
-- **Lossless compression** reduces the number of bits stored or transmitted while guaranteeing complete reconstruction of the original data. Everything in the data can be recovered as the original.
+**Lossless compression** reduces the number of bits stored or transmitted while guaranteeing complete reconstruction of the original data. Everything in the data can be recovered as the original.
 
-- **Lossy compression** significantly reduces the number of bits stored or transmitted, only allowing for the reconstruction of the most important details. 
+**Lossy compression** significantly reduces the number of bits stored or transmitted, only allowing for the reconstruction of the most important details. 
 
 **Metadata:** Data, or background information about certain data. 
 - **Ex:** [RGB Lab Code](https://drive.google.com/file/d/1l8uRnTh6FGXMLXf24Frtr56xy2bbJlj_/view?usp=sharing) and [RGB image on website](https://drive.google.com/file/d/1WKKz2eWaX_v9P92rXh2PeYQ86zHK-QTl/view?usp=sharing)
