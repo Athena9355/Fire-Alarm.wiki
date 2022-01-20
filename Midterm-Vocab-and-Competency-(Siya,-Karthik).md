@@ -127,4 +127,62 @@ class Palindrome:
 ```
 
 * CRUD
+     * Create, Read, Update, and Delete
+          - Create: New data being added to the database
+```
+# CRUD create/add
+@app_crud.route('/create/', methods=["POST"])
+def create():
+    """gets data from form and add it to Users table"""
+    if request.form:
+        po = Users(
+            request.form.get("name"),
+            request.form.get("fav_res"),
+            request.form.get("fav_food"),
+        )
+        po.create()
+    return redirect(url_for('crud.crud'))
+```
+          - Read: See all the database
+```
+# CRUD read
+@app_crud.route('/read/', methods=["POST"])
+def read():
+    """gets userid from form and obtains corresponding data from Users table"""
+    table = []
+    if request.form:
+        userid = request.form.get("userid")
+        po = user_by_id(userid)
+        if po is not None:
+            table = [po.read()]  # placed in list for easier/consistent use within HTML
+    return render_template("crud.html", table=table)
+```
+          - Update: Change information in data
+```
+# CRUD update
+@app_crud.route('/update/', methods=["POST"])
+def update():
+    """gets userid and name from form and filters and then data in  Users table"""
+    if request.form:
+        userid = request.form.get("userid")
+        name = request.form.get("name")
+        po = user_by_id(userid)
+        if po is not None:
+            po.update(name)
+    return redirect(url_for('crud.crud'))
+```
+          - Delete: Remove certain data with values to identify it 
+```
+# CRUD delete
+@app_crud.route('/delete/', methods=["POST"])
+def delete():
+    """gets userid from form delete corresponding record from Users table"""
+    if request.form:
+        userid = request.form.get("userid")
+        po = user_by_id(userid)
+        if po is not None:
+            po.delete()
+    return redirect(url_for('crud.crud'))
+```
+ 
 * Sort, Search-Linear/Binary
