@@ -27,21 +27,21 @@
 </tr>
 <tr>
 <td> Metadata </td>
-<td> column 2 </td>
+<td> <ul><li>Metadata: data that describes other data. E.g. the metadata of an image: author, size, resolution of the image</li></ul> </td>
 <td> column 3 </td> 
 </td>
 </tr>
 </tr>
 <tr>
 <td> Computer Network, Parallel/Distributed computing </td>
-<td> column 2 </td>
+<td> <ul><li>Computer network: connecting of two or more computers to share information</li><li>Parallel computing: computational method that breaks programs into smaller sequences that operates in parallel (at the same time)</li><li>Distributed computing: contains multiple devices that run as a single system.</li></ul> </td>
 <td> column 3 </td> 
 </td>
 </tr>
 </tr>
 <tr>
 <td> Protocol, TCP/IP, HTTP, GET, POST </td>
-<td> column 2 </td>
+<td> <ul><li>Protocol: a set of procedure for transmitting data between devices</li><li>TCP: transmission control protocol. defines how to establish and maintain a network conversation</li><li>IP: internet protocol. a number given to every device that is connected to the internet</li><li>HTTP: HyperText Transfer Protocol. standard protocol used to exchange files on the internet. </li><li>GET: is a HTTP method. GET is used to request data from a specific source</li><li>POST: POST is a HTTP method. POST is used to send data to a server</li></ul> </td>
 <td> column 3 </td> 
 </td>
 </tr>
