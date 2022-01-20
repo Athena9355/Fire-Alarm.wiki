@@ -34,6 +34,16 @@ Example: API using Fetch as an async-await function
 
 
 * **Blueprints**
+     * Connects a collection of files and other elements to the application
+```
+# blueprint defaults https://flask.palletsprojects.com/en/2.0.x/api/#blueprint-objects
+app_crud = Blueprint('crud', __name__,
+                     url_prefix='/crud',
+                     template_folder='templates/crud/',
+                     static_folder='static',
+                     static_url_path='assets')
+```
+
 * **MVC**
      * Model View Control, which explains how the three entities work together. 
      * Model 
