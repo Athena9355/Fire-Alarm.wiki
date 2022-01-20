@@ -94,30 +94,148 @@ Distributed computing:If we needed more than one device like bitcoin mining
 | ------------- | ------------- |
 | Protocol, TCP/IP, HTTP, GET, POST  | <ul><li>Protocol: a set of procedure for transmitting data between devices</li><li>TCP: transmission control protocol. defines how to establish and maintain a network conversation</li><li>IP: internet protocol. a number given to every device that is connected to the internet</li><li>HTTP: HyperText Transfer Protocol. standard protocol used to exchange files on the internet. </li><li>GET: is a HTTP method. GET is used to request data from a specific source</li><li>POST: POST is a HTTP method. POST is used to send data to a server</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 
+```
+@app.route('/gaurish')
+def gaurish():
+    url = "https://jokes-by-api-ninjas.p.rapidapi.com/v1/jokes"
+
+    headers = {
+        'x-rapidapi-host': "jokes-by-api-ninjas.p.rapidapi.com",
+        'x-rapidapi-key': "9fb1283360mshedc514375b603d6p156a26jsna7cd4ca5744a"
+    }
+
+    response = requests.request("GET", url, headers=headers)
+    print(response.text)
+    output = json.loads(response.text)
+    return render_template("gaurish.html", result=output)
+```
+
+
 |  Terms  | Definitions |
 | ------------- | ------------- |
 | Library, Dependencies, Import  | <ul><li>Library: a set of pre-written code, collection of files</li><li>Dependencies: describes the relationship between activities & specifies the order in which the activities need to be performed</li><li>Import: To convert a file into the required format required by the application.</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 
+
+```
+
+from flask import render_template, Blueprint
+from __init__ import app
+import requests
+import json
+
+```
 |  Terms  | Definitions |
 | ------------- | ------------- |
 | Web API, REST, FETCH, Async, Request, Response  | <ul><li>Web API: an interface that has a set of functions that allows programmers to access specific data of an application.</li><li>REST: aka REST API, RESTful API. an architectural style for an API that uses HTTP requests to access and use data.  </li><li>FETCH: provides a JavaScript interface for accessing and manipulating parts of the HTTP pipeline</li><li>Async API: application programming interfaces that return data for requests either immediately or at a later time</li><li>Request: receiving/requesting information from the server by the client application (e.g. mobile phone) </li><li>Response: the response of the API</li><li>In short, the user interface requests API for data and then the API passes a response to the user.</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 
+```
+ <form action="nutritional_info_api" id="search" method="POST" >
+            <label for="search">Search!</label>
+            <input name="search" id="search">
+            <input type="submit" value="  Search for nutritional information  ">
+            <!--<div style="height:1000px;width:1400px;overflow:auto;background-color:lightblue;color:white;scrollbar-base-color:gold;font-family:sans-serif;padding:10px;">
+            {{ information }}
+            </div>-->
+        </form>
+
+
+https://fire-alarm.tk/
+
+```
 |  Terms  | Definitions |
 | ------------- | ------------- |
 | Blueprints  | <ul><li>Blueprints: a high-level, general plan used in the development process of software</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 
+```
+app_crud = Blueprint('crud', __name__,
+                     url_prefix='/crud',
+                     template_folder='templates/crud/',
+                     static_folder='static',
+                     static_url_path='assets')
+```
 |  Terms  | Definitions |
 | ------------- | ------------- |
 | MVC  | <ul><li>MVC: stands for model view controller. is a design pattern for relating user interface with underlying data models. The model holds data, the view displays data in a web page, and the controller holds the main logic. </li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 
+```
+
+https://fire-alarm.tk/crud/
+
+
+# Default URL
+@app_crud.route('/')
+def crud():
+    """obtains all Users from table and loads Admin Form"""
+    return render_template("crud.html", table=users_all())
+
+
+```
 |  Terms  | Definitions |
 | ------------- | ------------- |
 | Code Sequence, Procedures/Functions, Procedural Abstraction  | <ul><li>Code Sequence: Order commands that are executed by a computer. Tasks are carried out in multiple sequential steps. This often means going from top to bottom and line by line as the code is read.</li><li>Procedures: A small section of a program that performs a specific task. This greatly simplifies code, making it easier for others to find errors in your programs. This is because it can be repeatedly used in the program. </li><li>Functions: Functions are sections of code designed for a specific task. They usually take in data, process it, and return a result.  </li><li>Procedural Abstraction: Procedures generalized by having variable parameters. Essentially, we as users give the specifications for what we want procedures to be carried out. </li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+
+```
+ <script>
+        // n is the unique image number
+        function makeGray(n){
+            if(document.getElementById("img"+n).src == document.getElementById("img_orig"+n).innerHTML){
+                document.getElementById("img"+n).src = document.getElementById("img_gray"+n).innerHTML;
+                }
+            else {
+                document.getElementById("img"+n).src = document.getElementById("img_orig"+n).innerHTML;
+            }
+        }
+        /**function makeColor(){
+            if(document.getElementById("img").src = document.getElementById("img_orig").innerHTML){
+                ;
+
+            }
+            else {
+                document.getElementById("img").src = document.getElementById("img_gray").innerHTML;
+          }
+       **/
+        /* We only need one function. If the image displayed is the orginal then clicking the button will make it grayscale.
+    Otherwise, clicking the button wil make non orginial image back into the original image.
+    getElementById is basically a very efficent way to refer to the id names we list later in the hidden p tags and names of the buttons. */
+    </script>
+```
+
 
 |  Terms  | Definitions |
 | ------------- | ------------- |
 | OOP, Class, Attribute, Method, Object  | <ul><li>OOP: Object-Oriented programming is a way that organizes the design of the software to be around data and objects rather than expressly functions and logic. Objects are data fields with unique characteristics.</li><li>Class: Written, defined structure to, ultimately, create an object for OOP. Class is, therefore, a code template for creating objects, giving initial values, and implementing behavior. Template definition of the method and variable particular to that object.</li><li>Attribute: Changeable attribute and component of the program that is interchanged for diff values. Therefore, defines a property of an object/element.</li><li>Method: The distinct logic sequence surrounding OOP.  A programmed procedure that’s part of the class and, as such, included in objects of that class</li><li>Object: Can have more than one method. But, at its core, is an abstract data type with elements of inheritance in some cases. Unlike code and data, OOS is based on integrating the two with the idea of the “object.”</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 
+```
+class Palindrome:
+    def __init__(self, candidate):
+        # input values
+        self._candidate = candidate  # input string
+        self._length = len(candidate)  # input length
+        # analysis values
+        self._is_a_palindrome = False  # initialize status
+        self._az09 = re.sub(r'[^a-zA-Z0-9]', '', self._candidate)  # alpha numeric characters
+        self._analysis = []  # array of tests
+        self._tests = 0  # counter of tests performed
+        # evaluate for palindrome
+        self.is_palindrome()
+    def is_palindrome(self):
+        c = self._az09
+        # Run loop from 0 to len/2 of string (middle is exit point)
+        tests = int(len(c) / 2)
+        for i in range(0, tests):
+            front = c[i];
+            back = c[len(c) - i - 1]
+            if front.lower() == back.lower():
+                self.logger(front, back, True)
+                self._tests += 1
+            else:
+                self.logger(front, back, False)
+                return
+        self._is_a_palindrome = True
+        return
+    def logger(self, front, back, result):
+        self._analysis.append({"test": self._tests, "front": front, "back": back, "result": result})
+```
 |  Terms  | Definitions |
 | ------------- | ------------- |
 | CRUD  | <ul><li>Crud is Create, Read, Update, and Delete. These 4 terms are emblematic of the basic processes needed in a persistent storage application mechanism. Basically, it’s able to store data even when the device is powered off.</li></ul>  | <ul> ```CRUD  ```</ul>  |
@@ -134,3 +252,52 @@ app_crud = Blueprint('crud', __name__,
 |  Terms  | Definitions |
 | ------------- | ------------- |
 | Sort, Search-Linear/Binary  | <ul><li>Sort: Puts the different elements of a list into a certain order (i.e. ascending or descending)</li><li>Linear Search: Scans one item at a time, does not skip any lines or such. As such, increasing the number of elements also increases the search time</li><li>Binary Search: Cuts search in half because the middle element is checked to see if it’s greater or less than the search value and so only needs to be done on either half of the list. Input data needs to be sorted in this type of search, while it does not in a linear search.</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+
+```
+function search_data() {
+            // fetch standard requires data set to a name-value pair
+            const term = document.getElementById("term");
+            const body = {
+                term: term.value
+            };
+
+            // fetch call with header options
+            fetch('/crud/search/term/', {
+                method: "POST",
+                credentials: "include",
+                body: JSON.stringify(body),
+                cache: "no-cache",
+                headers: new Headers({
+                    "content-type": "application/json"
+                })
+            })
+                // async then replies with response header
+                .then(function (response) {
+                    // prepare HTML search result container for new output
+                    const resultContainer = document.getElementById("result");
+                    // clean up from previous search
+                    while (resultContainer.firstChild) {
+                        resultContainer.removeChild(resultContainer.firstChild);
+                    }
+                    // trap error response from Web API
+                    if (response.status !== 200) {
+                        const errorMsg = 'Database response error: ' + response.status;
+                        console.log(errorMsg);
+                        const div = document.createElement("div");
+                        div.innerHTML = errorMsg;
+                        resultContainer.appendChild(div);
+                        return;
+                    }
+                    // response contains valid result
+                    response.json().then(function(data) {
+                        // loop through JSON and build HTML output
+                        for (let i = 0; i < data.length; i++) {
+                            const div = document.createElement("div");
+                            div.innerHTML = data[i].name + ' ' + data[i].fav_res;
+                            resultContainer.appendChild(div);
+                        }
+                    })
+                })
+        }
+
+```
