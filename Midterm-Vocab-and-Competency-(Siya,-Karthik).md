@@ -1,13 +1,13 @@
 List of tech terms required to show year-to-date competency
-* Binary/Hexadecimal, Bit, Nibble, Byte
+* **Binary/Hexadecimal, Bit, Nibble, Byte**
 Binary is a 
-* Data, Data Abstraction
-* Lossless/Lossy Compression
-* Metadata**
-* Computer Network, Parallel/Distributed computing
-* Protocol, TCP/IP, HTTP, GET, POST
-* Library, Dependencies, Import
-* Web API, REST, FETCH, Async, Request, Response
+* **Data, Data Abstraction**
+* **Lossless/Lossy Compression**
+* **Metadata**
+* **Computer Network, Parallel/Distributed computing**
+* **Protocol, TCP/IP, HTTP, GET, POST**
+* **Library, Dependencies, Import**
+* **Web API, REST, FETCH, Async, Request, Response**
      * API - Application Programming Interface
      * Fetch - Used to pull a server, library, or data and load the information on to your page.
      * Async
@@ -78,8 +78,8 @@ View (Dark mode Swith)
 </button>
 ```
 
-*** Code Sequence, Procedures/Functions, Procedural Abstraction**
-*** OOP, Class, Attribute, Method, Object**
+* **Code Sequence, Procedures/Functions, Procedural Abstraction**
+* **OOP, Class, Attribute, Method, Object**
      * Object Oriented Programming
      * Class - Design where everything is defined
      * Object - an instance of a class
@@ -126,7 +126,7 @@ class Palindrome:
     print(f"Woo is {Woo._is_a_palindrome}")
 ```
 
-*** CRUD**
+* **CRUD**
      * Create, Read, Update, and Delete
           - Create: New data being added to the database
 ```
@@ -185,4 +185,4 @@ def delete():
     return redirect(url_for('crud.crud'))
 ```
  
-*** Sort, Search-Linear/Binary**
+* **Sort, Search-Linear/Binary**
