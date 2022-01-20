@@ -41,7 +41,21 @@ This code is from the Palindrome test extra credit. The list of words that are b
 <tr>
 <td> Metadata </td>
 <td> <ul><li>Metadata: data that describes other data. E.g. the metadata of an image: author, size, resolution of the image</li></ul> </td>
-<td> column 3 </td> 
+<td>
+
+```
+{% for image in images %}
+                    <tr>
+                        <td>
+                            <div>{{image.label}}
+                                <meta name="viewport" content="width=device-width, initial-scale=1">
+
+                                </head>
+                            </div>
+```
+
+In the RGB lab, the code from above codes for the display of the metadata of the images. 
+</td> 
 </td>
 </tr>
 </tr>
