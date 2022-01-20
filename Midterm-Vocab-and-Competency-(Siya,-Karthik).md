@@ -1,13 +1,13 @@
 List of tech terms required to show year-to-date competency
-*** Binary/Hexadecimal, Bit, Nibble, Byte **
+* Binary/Hexadecimal, Bit, Nibble, Byte
 Binary is a 
-*** Data, Data Abstraction**
-*** Lossless/Lossy Compression**
-*** Metadata**
-*** Computer Network, Parallel/Distributed computing**
-*** Protocol, TCP/IP, HTTP, GET, POST**
-*** Library, Dependencies, Import**
-*** Web API, REST, FETCH, Async, Request, Response**
+* Data, Data Abstraction
+* Lossless/Lossy Compression
+* Metadata**
+* Computer Network, Parallel/Distributed computing
+* Protocol, TCP/IP, HTTP, GET, POST
+* Library, Dependencies, Import
+* Web API, REST, FETCH, Async, Request, Response
      * API - Application Programming Interface
      * Fetch - Used to pull a server, library, or data and load the information on to your page.
      * Async
@@ -33,8 +33,8 @@ Example: API using Fetch as an async-await function
 
 
 
-*** Blueprints**
-*** MVC**
+* **Blueprints**
+* **MVC**
      * Model View Control, which explains how the three entities work together. 
      * Model 
           * Handles the data
