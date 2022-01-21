@@ -1,30 +1,64 @@
-List of tech terms required to show year-to-date competency
-* **Binary/Hexadecimal, Bit, Nibble, Byte**
-Binary is a
+### List of tech terms required to show year-to-date competency
+
+**Binary/Hexadecimal, Bit, Nibble, Byte**
+
+* Binary is a number system made up of 0s and 1s, used by computers to process all data
+* 2 digits: 0 = off, 1 = on
+* Bit is a binary digit
+* Byte - collection of 8 bits
+* Nibble - collection of 4 bits
+* Hexadecimal is 16 base system 
+* Simplifies how binary is represented 
+
+
+***
+
 
 ***
  
 * **Data, Data Abstraction**
 
+* Simplifying to focus on main idea
+* Removes unnecessary details 
+
+
 ***
 
 * **Lossless/Lossy Compression**
+
+* Lossless retains the original data from the compressed file and is able to execute it perfectly 
+* Lossy permanently discards data from the original file, compressing it 
 
 ***
 
 * **Metadata**
 
+* Author, date created, date modified, file size 
+* Provides information on data without directly including the data itself 
+
+
 ***
 
 * **Computer Network, Parallel/Distributed computing**
 
+* Computer networking  - 2 or more computers connected sharing data provided by network nodes 
+* parallel/distributed computing  - breaking up tasks and running them at the same time 
+
 ***
 
 * **Protocol, TCP/IP, HTTP, GET, POST**
+* Protocol is guidelines for data communication 
+* TCP - Transmission Control Protocol 
+* IP - Internet Protocol, a number connected to a computer network used for communication 
+* HTTP - HyperText Transfer Protocol 
+* GET - request data from a specific source 
+* POST - send data to a server in order to update it 
+
 
 ***
 
 * **Library, Dependencies, Import**
+* Allows you to gain access to code from another module through importing it 
 
 ***
 
