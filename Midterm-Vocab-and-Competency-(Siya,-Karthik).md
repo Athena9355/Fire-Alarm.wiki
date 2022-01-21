@@ -89,6 +89,40 @@ View (Dark mode Swith)
 ```
 
 * **Code Sequence, Procedures/Functions, Procedural Abstraction**
+     * Order in which code is executed
+     * A function is a procedure that returns a value
+     * Procedural Abstraction - Deletes duplicate code --> the act of using functions and procedures efficiently
+```
+$(document).ready(function(){
+            $('#eatery').on('change', function() {
+                // in-n-out
+                if ( this.value == '0')
+                {
+                    $("#innout").show();
+                }
+                else
+                {
+                    $("#innout").hide();
+
+                    // breakfast republic
+                    if ( this.value == '1')
+                    {
+                        $("#br").show();
+                    }
+                    else
+                    {
+                        $("#br").hide();
+                    }
+``` 
+```
+    function sum(){
+        var val1 = document.getElementById('inc').value;
+        var val2 = document.getElementById('inc1').value;
+        var sum = Number(val1) + Number(val2);
+        document.getElementById('total').value = sum;
+    }
+```
+
 * **OOP, Class, Attribute, Method, Object**
      * Object Oriented Programming
      * Class - Design where everything is defined
