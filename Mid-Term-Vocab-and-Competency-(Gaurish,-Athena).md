@@ -118,9 +118,11 @@ In the RGB lab, the code from above codes for the display of the metadata of the
 
 ```
 Computer Network: When we zoom together as a class and PUSD wifi sort of connects our computers.
-Parallel Computing: The parts of like-new computers that will have several different parts, cores, and processors that work together.
-Distributed computing:If we needed more than one device like bitcoin mining
+Parallel Computing: The parts of like-new computers that will have several different parts, cores, and processors that work together. Perhaps like multiple programs working together on a computer.
+Distributed computing: If we needed more than one device like bitcoin mining
 ```
+![](https://content.fortune.com/wp-content/uploads/2021/05/GettyImages-1231875304-e1620921270403.jpg)
+![](https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/MZ2KB5T3NQI6VIJQ35LTI2PQSQ.jpg)
 
 |  Terms  | Definitions |
 | ------------- | ------------- |
@@ -142,6 +144,8 @@ def gaurish():
     return render_template("gaurish.html", result=output)
 ```
 
+![](https://images.clipartlogo.com/files/istock/previews/1044/104439935-highway-communication-system-and-vehicles-front-view.jpg)
+![](https://www.computerhope.com/jargon/p/protocol.jpg)
 
 |  Terms  | Definitions |
 | ------------- | ------------- |
@@ -164,7 +168,8 @@ import requests
 from crud.model import Users
 ```
 
-
+![](https://www.bbva.com/wp-content/uploads/2018/05/image_0-1.png)
+![](https://blog-c7ff.kxcdn.com/blog/wp-content/uploads/2017/01/ML_Lie-01-compressed.jpg)
 |  Terms  | Definitions |
 | ------------- | ------------- |
 | Web API, REST, FETCH, Async, Request, Response  | <ul><li>Web API: an interface that has a set of functions that allows programmers to access specific data of an application.</li><li>REST: aka REST API, RESTful API. an architectural style for an API that uses HTTP requests to access and use data.  </li><li>FETCH: provides a JavaScript interface for accessing and manipulating parts of the HTTP pipeline</li><li>Async API: application programming interfaces that return data for requests either immediately or at a later time</li><li>Request: receiving/requesting information from the server by the client application (e.g. mobile phone) </li><li>Response: the response of the API</li><li>In short, the user interface requests API for data and then the API passes a response to the user.</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
