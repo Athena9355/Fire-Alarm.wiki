@@ -188,6 +188,9 @@ from crud.model import Users
 https://fire-alarm.tk/
 
 ```
+![](https://images.idgesg.net/images/article/2018/04/futuristic_digital_tunnel_by_cetin_aydn_cetin_aydin_cc0_via_pixabay_1200x800-100756084-large.jpg?auto=webp&quality=85,70)
+![](https://www.analyticsvidhya.com/wp-content/uploads/2016/11/Screen-Shot-2016-11-18-at-10.20.04-AM.png)
+![](https://study.com/cimages/videopreview/videopreview-full/kg7jeue1w3.jpg)
 |  Terms  | Definitions |
 | ------------- | ------------- |
 | Blueprints  | <ul><li>Blueprints: a high-level, general plan used in the development process of software</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
@@ -363,3 +366,5 @@ function search_data() {
         }
 
 ```
+![](https://blog.penjee.com/wp-content/uploads/2015/04/binary-and-linear-search-animations.gif)
+![](https://cdn.educba.com/academy/wp-content/uploads/2019/09/Sorting-In-R.png.webp)
