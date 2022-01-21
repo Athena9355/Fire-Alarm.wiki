@@ -35,6 +35,7 @@ Topics to Present
             }
         }
 ```
+![](https://i.ytimg.com/vi/gs4Sb4ar4qw/maxresdefault.jpg)
 |  Terms  | Definitions |
 | ------------- | ------------- | 
 | Data, Data Abstraction  | <ul><li>Data: a form of stored information</li><li>Data abstraction: a reduction of data to a simplified representation. Example: lists</li></ul>  | 
