@@ -1,12 +1,33 @@
 List of tech terms required to show year-to-date competency
 * **Binary/Hexadecimal, Bit, Nibble, Byte**
-Binary is a 
+Binary is a
+
+***
+ 
 * **Data, Data Abstraction**
+
+***
+
 * **Lossless/Lossy Compression**
+
+***
+
 * **Metadata**
+
+***
+
 * **Computer Network, Parallel/Distributed computing**
+
+***
+
 * **Protocol, TCP/IP, HTTP, GET, POST**
+
+***
+
 * **Library, Dependencies, Import**
+
+***
+
 * **Web API, REST, FETCH, Async, Request, Response**
      * API - Application Programming Interface
      * Fetch - Used to pull a server, library, or data and load the information on to your page.
@@ -31,6 +52,8 @@ Example: API using Fetch as an async-await function
                 console.log("\n");
 ```
 
+
+***
 
 
 * **Blueprints**
@@ -88,6 +111,8 @@ View (Dark mode Swith)
 </button>
 ```
 
+***
+
 * **Code Sequence, Procedures/Functions, Procedural Abstraction**
      * Order in which code is executed
      * A function is a procedure that returns a value
@@ -122,6 +147,8 @@ $(document).ready(function(){
         document.getElementById('total').value = sum;
     }
 ```
+
+***
 
 * **OOP, Class, Attribute, Method, Object**
      * Object Oriented Programming
@@ -169,6 +196,8 @@ class Palindrome:
     print(f"Mom is {Mom._is_a_palindrome}")
     print(f"Woo is {Woo._is_a_palindrome}")
 ```
+
+***
 
 * **CRUD**
      * Create, Read, Update, and Delete
@@ -231,5 +260,11 @@ def delete():
             po.delete()
     return redirect(url_for('crud.crud'))
 ```
+
+***
  
 * **Sort, Search-Linear/Binary**
+     * Sort: Puts the different elements of a list into a certain order
+     * Linear Search: Scans one item at a time, does not skip any lines or such.
+     * Binary Search: Cuts search in half and checks the middle element if it’s greater or less than the search value
+![Binary Search](https://hackernoon.com/hn-images/1*DOR__3reJYPwGuyytG520g.jpeg)
