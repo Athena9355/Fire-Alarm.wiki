@@ -64,6 +64,7 @@ if __name__ == "__main__":
 
 This code is from the Palindrome test extra credit. The list of words that are being tested are made into a list called candidate. The code that comes after runs every element in the list through the for loop. This is an example of data abstraction because instead of having the same code copied with a different candidate to test both candidates, list provides a simplified representation for both words.
 
+![](https://st3.depositphotos.com/1008801/15684/v/1600/depositphotos_156849170-stock-illustration-paper-shopping-bag-full-of.jpg)
 |  Terms  | Definitions |
 | ------------- | ------------- |
 | Lossless/Lossy Compression  | <ul><li>Lossless Compression: a method of compressing data that allows the data to be fully recovered from the compressed data</li><li>Lossy Compression: a method of compressing data that discards some data from the original file; therefore, the original data cannot be fully recovered from the compressed data.</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
@@ -75,6 +76,9 @@ Lossly: TIFF (.tiff), GIF (.gif), and PNG (.png) files
 
 ```
 
+![](https://www.primeinspiration.com/wp-content/uploads/2016/09/video-compression.jpg)
+![Lossless](https://media1.popsugar-assets.com/files/thumbor/2VpLVXWnRiVajlnV5LzHPuKUdzw/fit-in/2048xorig/filters:format_auto-!!-:strip_icc-!!-/2012/08/35/3/301/3019466/4f78d9e280879d11_folded_notes/i/Passing-Origami-Style-Folded-Notes.jpeg)
+![](https://16sparrows.typepad.com/.a/6a00d834515a1f69e2017d424ea9a3970c-800wi)
 |  Terms  | Definitions |
 | ------------- | ------------- |
 | Metadata  | <ul><li>Metadata: data that describes other data. E.g. the metadata of an image: author, size, resolution of the image</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
@@ -107,7 +111,7 @@ def image_data(path=Path("static/assets/"), img_list=None):  # path of static im
 ```
 In the RGB lab, the code from above codes for the display of the metadata of the images. 
 
-
+![](https://media-cdn.tripadvisor.com/media/photo-s/0b/34/36/bf/in-the-museum-building.jpg)
 |  Terms  | Definitions |
 | ------------- | ------------- |
 | Computer Network, Parallel/Distributed computing  | <ul><li>Computer network: connecting of two or more computers to share information</li><li>Parallel computing: computational method that breaks programs into smaller sequences that operates in parallel (at the same time)</li><li>Distributed computing: contains multiple devices that run as a single system.</li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
