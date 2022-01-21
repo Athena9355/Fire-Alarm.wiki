@@ -10,6 +10,10 @@
 ## Data, Data Abstraction (Aadya)
 Reduces complexity, hides unnecessary details and helps us focus on the main idea.
 
+```
+x = "hello"
+```
+
 # Lossless/Lossy Compression 
 ## Lossless compression (Aadya)
 Reduces the number of bits stored or transmitted while guaranteeing complete reconstruction of the original data. Everything in the data can be recovered as the original.
