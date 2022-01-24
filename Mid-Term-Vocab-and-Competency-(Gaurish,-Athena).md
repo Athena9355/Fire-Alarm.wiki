@@ -249,22 +249,7 @@ def crud():
     </script>
 ```
 
-```        
-function drawSnakePart(snakePart) { /*draws the new boxes of snake, i.e. parts of snake*/
-
-        snakeboard_ctx.fillStyle = snake_col; /*color of new part is the same as snake_col defined before*/
-
-        snakeboard_ctx.strokestyle = snake_border; /*color of the border of new part is the same as snake_border defined before*/
-
-        snakeboard_ctx.fillRect(snakePart.x, snakePart.y, 10, 10);
-        /*fills in the new part with color + locate the color of the new part to the end of the snake*/
-
-        snakeboard_ctx.strokeRect(snakePart.x, snakePart.y, 10, 10);
-        /*draws a border aroudn the new part + locate the border to the end of the snake */
-    }
-```
-
-Under snakegame.html, the functions drawSnakePart draws boxes, color the boxes, and align them in a line. The function drawSnakePart is later called and reused in other parts of the code.
+![recipe](https://www.google.com/url?sa=i&url=https%3A%2F%2Flearnenglishteens.britishcouncil.org%2Fskills%2Fwriting%2Fpre-intermediate-a2%2Frecipe&psig=AOvVaw246ommm_KvIgsVVx6EYbB8&ust=1643143545361000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCICvsO2gy_UCFQAAAAAdAAAAABAD)
 
 |  Terms  | Definitions |
 | ------------- | ------------- |
