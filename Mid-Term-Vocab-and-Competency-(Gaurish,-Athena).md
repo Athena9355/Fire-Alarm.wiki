@@ -249,7 +249,7 @@ def crud():
     </script>
 ```
 
-![recipe](https://learnenglishteens.britishcouncil.org/sites/teens/files/a_recipe_1.jpg)
+![recipe](https://image.winudf.com/v2/image/Y29tLkRlc2lnbnNMb3VuZ2Uuc2FsbWFuLkNoaWNrZW5LYXJhaGlFbmdsaXNoUmVjaXBpZXNfc2NyZWVuc2hvdHNfMF84MGFhMmMwNw/screen-0.jpg?fakeurl=1&type=.jpg)
 
 |  Terms  | Definitions |
 | ------------- | ------------- |
