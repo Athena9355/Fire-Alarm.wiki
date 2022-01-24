@@ -11,8 +11,6 @@
 * Simplifies how binary is represented 
 
 
-***
-
 
 ***
  
