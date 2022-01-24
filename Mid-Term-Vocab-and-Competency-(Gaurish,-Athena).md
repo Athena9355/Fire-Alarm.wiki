@@ -221,7 +221,7 @@ def crud():
 ```
 |  Terms  | Definitions |
 | ------------- | ------------- |
-| Code Sequence, Procedures/Functions, Procedural Abstraction  | <ul><li>Code Sequence: Order commands that are executed by a computer. Tasks are carried out in multiple sequential steps. This often means going from top to bottom and line by line as the code is read.</li><li>Procedures: A small section of a program that performs a specific task. This greatly simplifies code, making it easier for others to find errors in your programs. This is because it can be repeatedly used in the program. </li><li>Functions: Functions are sections of code designed for a specific task. They usually take in data, process it, and return a result.  </li><li>Procedural Abstraction: Procedures generalized by having variable parameters. Essentially, we as users give the specifications for what we want procedures to be carried out. </li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
+| Code Sequence, Procedures/Functions, Procedural Abstraction  | <ul><li>Code Sequence: Order commands that are executed by a computer. Tasks are carried out in multiple sequential steps. This often means going from top to bottom and line by line as the code is read.</li><li>Procedures/Functions: A small section of a program that performs a specific task. This greatly simplifies code, making it easier for others to find errors in your programs. This is because it can be repeatedly used in the program. </li><li>Procedural Abstraction: Procedures generalized by having variable parameters. Essentially, we as users give the specifications for what we want procedures to be carried out. </li></ul>  | <ul><li>item1</li><li>item2</li></ul>  |
 
 ```
  <script>
