@@ -10,14 +10,17 @@
 * Hexadecimal is 16 base system 
 * Simplifies how binary is represented 
 
+![](https://circuitglobe.com/wp-content/uploads/2016/09/hexadecimal-to-binary-conversion-examples-3.jpg)
 
 
 ***
  
 * **Data, Data Abstraction**
 
+* Bundles variables together in lists to avoid being repetitive in code 
 * Simplifying to focus on main idea
 * Removes unnecessary details 
+* examples: lists and strings 
 
 
 ***
@@ -33,7 +36,15 @@
 
 * Author, date created, date modified, file size 
 * Provides information on data without directly including the data itself 
-
+```
+<!--dropdown menu/filter-->
+<!DOCTYPE html>
+<html>
+<p1>asian food</p1>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+```
 
 ***
 
@@ -57,7 +68,19 @@
 
 * **Library, Dependencies, Import**
 * Allows you to gain access to code from another module through importing it 
+```
+# import "packages" from flask
+from flask import Flask, render_template, request
+import requests, json
+```
+```
+from templates.aadya_aboutme_api import get_numberfact
+from templates.athena_aboutme_api import get_word
+from templates.siya_aboutme_api import siya
+from templates.nutritional_info_api import get_info
 
+from crud.app_crud import app_crud
+```
 ***
 
 * **Web API, REST, FETCH, Async, Request, Response**
