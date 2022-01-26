@@ -1,6 +1,6 @@
 List of tech terms required to show year-to-date competency
 
-# **Binary/Hexadecimal, Bit, Nibble, Byte**
+# * **Binary/Hexadecimal, Bit, Nibble, Byte**
 
 * Binary is a number system made up of 0s and 1s, used by computers to process all data
 * 2 digits: 0 = off, 1 = on
