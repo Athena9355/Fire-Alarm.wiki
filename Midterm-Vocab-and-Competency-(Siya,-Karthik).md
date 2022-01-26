@@ -1,6 +1,6 @@
-### List of tech terms required to show year-to-date competency
+List of tech terms required to show year-to-date competency
 
-**Binary/Hexadecimal, Bit, Nibble, Byte**
+# **Binary/Hexadecimal, Bit, Nibble, Byte**
 
 * Binary is a number system made up of 0s and 1s, used by computers to process all data
 * 2 digits: 0 = off, 1 = on
@@ -15,7 +15,7 @@
 
 ***
  
-* **Data, Data Abstraction**
+# * **Data, Data Abstraction**
 
 * Bundles variables together in lists to avoid being repetitive in code 
 * Simplifying to focus on main idea
@@ -25,14 +25,14 @@
 
 ***
 
-* **Lossless/Lossy Compression**
+# * **Lossless/Lossy Compression**
 
 * Lossless retains the original data from the compressed file and is able to execute it perfectly 
 * Lossy permanently discards data from the original file, compressing it 
 
 ***
 
-* **Metadata**
+# * **Metadata**
 
 * Author, date created, date modified, file size 
 * Provides information on data without directly including the data itself 
@@ -48,14 +48,14 @@
 
 ***
 
-* **Computer Network, Parallel/Distributed computing**
+# * **Computer Network, Parallel/Distributed computing**
 
 * Computer networking  - 2 or more computers connected sharing data provided by network nodes 
 * parallel/distributed computing  - breaking up tasks and running them at the same time 
 
 ***
 
-* **Protocol, TCP/IP, HTTP, GET, POST**
+# * **Protocol, TCP/IP, HTTP, GET, POST**
 * Protocol is guidelines for data communication 
 * TCP - Transmission Control Protocol 
 * IP - Internet Protocol, a number connected to a computer network used for communication 
@@ -66,7 +66,7 @@
 
 ***
 
-* **Library, Dependencies, Import**
+# * **Library, Dependencies, Import**
 * Allows you to gain access to code from another module through importing it 
 ```
 # import "packages" from flask
@@ -83,7 +83,7 @@ from crud.app_crud import app_crud
 ```
 ***
 
-* **Web API, REST, FETCH, Async, Request, Response**
+# * **Web API, REST, FETCH, Async, Request, Response**
      * API - Application Programming Interface
      * Fetch - Used to pull a server, library, or data and load the information on to your page.
      * Async
@@ -111,7 +111,7 @@ Example: API using Fetch as an async-await function
 ***
 
 
-* **Blueprints**
+# * **Blueprints**
      * Connects a collection of files and other elements to the application
 ```
 # blueprint defaults https://flask.palletsprojects.com/en/2.0.x/api/#blueprint-objects
@@ -122,7 +122,7 @@ app_crud = Blueprint('crud', __name__,
                      static_url_path='assets')
 ```
 
-* **MVC**
+# * **MVC**
      * Model View Control, which explains how the three entities work together. 
      * Model 
           * Handles the data
@@ -168,7 +168,7 @@ View (Dark mode Swith)
 
 ***
 
-* **Code Sequence, Procedures/Functions, Procedural Abstraction**
+# * **Code Sequence, Procedures/Functions, Procedural Abstraction**
      * Order in which code is executed
      * A function is a procedure that returns a value
      * Procedural Abstraction - Deletes duplicate code --> the act of using functions and procedures efficiently
@@ -205,7 +205,7 @@ $(document).ready(function(){
 
 ***
 
-* **OOP, Class, Attribute, Method, Object**
+# * **OOP, Class, Attribute, Method, Object**
      * Object Oriented Programming
      * Class - Design where everything is defined
      * Object - an instance of a class
@@ -254,7 +254,7 @@ class Palindrome:
 
 ***
 
-* **CRUD**
+# * **CRUD**
      * Create, Read, Update, and Delete
           - Create: New data being added to the database
           - Read: See all the database
@@ -318,7 +318,7 @@ def delete():
 
 ***
  
-* **Sort, Search-Linear/Binary**
+# * **Sort, Search-Linear/Binary**
      * Sort: Puts the different elements of a list into a certain order
      * Linear Search: Scans one item at a time, does not skip any lines or such.
      * Binary Search: Cuts search in half and checks the middle element if it’s greater or less than the search value
