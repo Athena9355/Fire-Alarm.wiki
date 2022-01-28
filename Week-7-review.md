@@ -1,4 +1,4 @@
-##**Key PBLs**
+### **Key PBLs**
 1. Recipe Generator 
 2. Menus for Restaurants / Menu Generator
 3. Fun Zone / Sentence Generator
@@ -6,14 +6,14 @@
 5. Calorie Counter
 6. Snake Game
 
-##**Github Pages, Jekyll, WIKI**
+### **Github Pages, Jekyll, WIKI**
 
-##**Sassy / Bootstrap**
+### **Sassy / Bootstrap**
 
-##**Async Operation**
+### **Async Operation**
 
-##**CRUD in Database**
+### **CRUD in Database**
 
-##**Blueprint illustration/demonstration**
+### **Blueprint illustration/demonstration**
 
-##**Filtering data from Database**
+### **Filtering data from Database**
