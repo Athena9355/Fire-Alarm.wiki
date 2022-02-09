@@ -23,6 +23,6 @@
 > * video may not contain: any distinguishing information about yourself, Voice narration
 > * video must be: .mp4, .wmv, .avi, or .mov, lest than 1 min, less than 30 MB
 
-### description and outline of our Create Task
-
+### Description and outline of our Create Task
+* the problem that we aimed to solve is that there is a lack of enjoyment among today's youth. With the rising challenges of economic inequality and global warming, teens today can often forget the enjoyment of just playing a simply game. Stuck inside our homes in the midst of a tragic pandemic, many students are unable to go outside and practice sports that improves their hand eye coordinate. So, as a society, we must ask ourselves this one question-- are we willing to have the computer programs in place to provide enjoyment and training to the hand-eye coordinate of today's youth. 
 
