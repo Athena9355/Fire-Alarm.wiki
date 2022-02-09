@@ -71,9 +71,9 @@ List of tech terms required to show year-to-date competency
 * GET - request data from a specific source 
 * POST - send data to a server in order to update it 
 
-```
+
 ![](https://www.guru99.com/images/1/093019_0615_TCPIPModelW2.png)
-```
+
 
 ```
 @app.route('/nutritional_info_api', methods=['GET', 'POST'])
