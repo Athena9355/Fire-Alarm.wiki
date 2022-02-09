@@ -54,9 +54,12 @@ List of tech terms required to show year-to-date competency
 # * **Computer Network, Parallel/Distributed computing**
 
 * Computer networking  - 2 or more computers connected sharing data provided by network nodes 
-* parallel/distributed computing  - breaking up tasks and running them at the same time 
 
 ![](https://fiverr-res.cloudinary.com/images/t_main1,q_auto,f_auto,q_auto,f_auto/gigs/106534714/original/be27ca7d529a2bc2db19eb2b1ac154ae3622d90e/design-and-configure-your-cisco-packet-tracer-networks.png)
+
+* Parallel/distributed computing  - breaking up tasks and running them at the same time 
+
+![](https://www.oreilly.com/library/view/distributed-computing-in/9781787126992/assets/e1153739-f551-4f1f-a44a-8effcd193099.png)
 
 ***
 
