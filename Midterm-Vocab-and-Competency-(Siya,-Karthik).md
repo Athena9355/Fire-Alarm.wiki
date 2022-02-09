@@ -22,7 +22,8 @@ List of tech terms required to show year-to-date competency
 * Removes unnecessary details 
 * examples: lists and strings 
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.journaldev.com%2F33191%2Fwhat-is-abstraction-in-oops&psig=AOvVaw1xTOpG81Be5ytieEri3znT&ust=1644524407553000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCMjmi_248_UCFQAAAAAdAAAAABAK)
+![](https://www.journaldev.com/wp-content/uploads/2019/09/data-abstraction.png.webp)
+
 ***
 
 # * **Lossless/Lossy Compression**
