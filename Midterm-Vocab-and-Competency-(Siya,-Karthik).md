@@ -31,6 +31,8 @@ List of tech terms required to show year-to-date competency
 * Lossless retains the original data from the compressed file and is able to execute it perfectly 
 * Lossy permanently discards data from the original file, compressing it 
 
+![](https://i.pcmag.com/imagery/encyclopedia-terms/lossless-compression-lossy.fit_lim.size_2000x.gif)
+
 ***
 
 # * **Metadata**
