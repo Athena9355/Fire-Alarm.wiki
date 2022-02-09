@@ -71,6 +71,19 @@ List of tech terms required to show year-to-date competency
 * GET - request data from a specific source 
 * POST - send data to a server in order to update it 
 
+```
+@app.route('/nutritional_info_api', methods=['GET', 'POST'])
+def search():
+    result = ""
+    if request.form:
+        ingredient = request.form.get("search")
+        result = get_info(ingredient)
+        render_template("athena.html", result=result)  # works when nutrition.html is changed to athena.html
+        # if len(input_word) == 0:  # no input
+        # print("Please enter an input")
+        # print(result)
+    return render_template("athena.html", result=result)  # works when nutrition.html is changed to athena.html
+```
 
 ***
 
