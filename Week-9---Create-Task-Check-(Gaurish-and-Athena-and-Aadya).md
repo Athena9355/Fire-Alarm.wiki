@@ -33,5 +33,5 @@
 > * We will include a score tracker
 > * We will create a timer
 > * We will create an arcade ranking system to store the score and display it
-> * 
+> * We will make a random number generator that allows the player to have a chance of winning the AI
 
