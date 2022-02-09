@@ -8,7 +8,23 @@
 
 ### General Requirements of Create Task
 * Code Requirements
+> * submitted in PDF file
+> * Include comments or acknowledgments for any part of the submitted program code that is not written by the students
+> * include inputs from one of the following: the user (including user actions that trigger events), a device, an online data stream, a file
+> * use a list or other collection type
+> * use at least one procedure that includes: procedure name, return type, multiple parameters. the procedure has to be called
+> * include an algorithm that includes sequencing, selection, and iteration
+> * output based on input
+
 * Video Requirements
+> * 
+> * 
+> * 
+> * 
+> * 
+> * 
+> * 
+> * 
 
 ### description and outline of our Create Task
 
