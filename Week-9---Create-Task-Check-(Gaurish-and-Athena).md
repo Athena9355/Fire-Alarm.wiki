@@ -17,14 +17,11 @@
 > * output based on input
 
 * Video Requirements
-> * 
-> * 
-> * 
-> * 
-> * 
-> * 
-> * 
-> * 
+> * video that demonstrates the program
+> * **no collaboration**
+> * must demonstrate in the video: input to program,aAt least one aspect of the functionality of program, output produced by your program
+> * video may not contain: any distinguishing information about yourself, Voice narration
+> * video must be: .mp4, .wmv, .avi, or .mov, lest than 1 min, less than 30 MB
 
 ### description and outline of our Create Task
 
