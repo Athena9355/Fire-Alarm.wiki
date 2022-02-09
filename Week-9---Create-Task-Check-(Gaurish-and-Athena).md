@@ -27,4 +27,11 @@
 * the problem that we aimed to solve is that there is a lack of enjoyment among today's youth. With the rising challenges of economic inequality and global warming, teens today can often forget the enjoyment of just playing a simply game. Stuck inside our homes in the midst of a tragic pandemic, many students are unable to go outside and practice sports that improves their hand eye coordinate. So, as a society, we must ask ourselves this one question-- are we willing to have the computer programs in place to provide enjoyment and training to the hand-eye coordinate of today's youth. 
 * our create task project will be a game involving a ball bounced between two players, simulating the sport racquetball. The player will be able to play against a computer-simulated AI. There will be a counter to see how many points the player has won in a row, as well as customizability outfits. We're not in the business of making a game, we're in the business of creating a community here. There will be the capability to randomize the ability of each each puck to respond and such. 
 * As a clear disclaimer, we used learned from some of the initially "pong" code shown by a video tutorial. We will be sure to clearly cite this source of inspiration and usage. However, we are building off of many basic ideas on the video to create our own. Furthermore, we changed the base code in some key ways to depict ou knowledge of the basis of the game. As per the CB req, we will write very clear comments and acknowledgments from this source
+* Additional features that we will add to the original pong game built for week 8:
+> * We will rewrite the code in different logic
+> * We will change the layout of the game to make it more visually appealing
+> * We will include a score tracker
+> * We will create a timer
+> * We will create an arcade ranking system to store the score and display it
+> * 
 
