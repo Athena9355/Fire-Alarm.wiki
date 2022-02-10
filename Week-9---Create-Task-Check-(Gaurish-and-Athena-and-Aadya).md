@@ -31,7 +31,8 @@
 > * We will rewrite the code in different logic
 > * We will change the layout of the game to make it more visually appealing
 > * We will include a score tracker
-> * We will create a timer
+> * We will create a timer that keeps track of the time
 > * We will create an arcade ranking system to store the score and display it
 > * We will make a random number generator that allows the player to have a chance of winning the AI
+> * We will add different levels to the game (i.e. the player can change the speed of the ball or the "accuracy" of the AI)
 
