@@ -109,11 +109,13 @@ from crud.app_crud import app_crud
 ***
 
 # * **Web API, REST, FETCH, Async, Request, Response**
+
      * API - Application Programming Interface
      * Fetch - Used to pull a server, library, or data and load the information on to your page.
      * Async
           * The function operates asynchronously via event loop
           * It uses an implicit Promise to return the result
+
 Example: API using Fetch as an async-await function 
 ```
     async function getLatestCOVID19Data()
