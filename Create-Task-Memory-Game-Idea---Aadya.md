@@ -53,3 +53,4 @@ I also hope to jumble the cards upon refresh of the page, so the user can play i
 * So far, from the requirement, I have:
   * an input and output, where the input is clicking and the and output is changing the image.
   * I have data attraction, in the form of variables. Each of the card images are being referenced with a variable. I plan on adding a list of cards, instead of having a bunch of image tags. This meets the video requirements from the college board!. 
+* So far, the PBL integration in my code comes from the image swap function. I reused some of the code from my about me page. 
