@@ -48,5 +48,5 @@ I also hope to jumble the cards upon refresh of the page, so the user can play i
 
 
 ### Progress
-* In Week 9, I created the basic cards set up. When you click on the cards, the images will be replaced with a card image. However, the code is a bit long and repetitive, so this weekend, I hope to make the code more efficient, but creating only 1 function instead of 6
-
+* In Week 9, I created the basic cards set up. When you click on the cards, the images will be replaced with a card image. However, the code is a bit long and repetitive, so this weekend, I hope to make the code more efficient but creating only 1 function instead of 6
+* In addition to this, I also created a function where you were to give it a min and max value, then it would generate a random card_back#
