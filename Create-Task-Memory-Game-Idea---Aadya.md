@@ -43,4 +43,10 @@
     * JS: if (image_card1) == (image_card2), then card1 and card2 disappear. 
     * If not, return back the generic cards of the 2 cards. 
   * Using JS, I also need to make sure that all the other cards will be unclickable if 2 cards are already showing. 
+* Features that I hope to add is a timer, that records how long the user takes to play the game. 
+I also hope to jumble the cards upon refresh of the page, so the user can play it multiple times. 
+
+
+### Progress
+* In Week 9, I created the basic cards set up. When you click on the cards, the images will be replaced with a card image. However, the code is a bit long and repetitive, so this weekend, I hope to make the code more efficient, but creating only 1 function instead of 6
 
