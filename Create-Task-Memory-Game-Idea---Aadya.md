@@ -50,3 +50,6 @@ I also hope to jumble the cards upon refresh of the page, so the user can play i
 ### Progress
 * In Week 9, I created the basic cards set up. When you click on the cards, the images will be replaced with a card image. However, the code is a bit long and repetitive, so this weekend, I hope to make the code more efficient but creating only 1 function instead of 6
 * In addition to this, I also created a function where you were to give it a min and max value, then it would generate a random card_back#
+* So far, from the requirement, I have:
+  * an input and output, where the input is clicking and the and output is changing the image.
+  * I have data attraction, in the form of variables. Each of the card images are being referenced with a variable. I plan on adding a list of cards, instead of having a bunch of image tags. This meets the video requirements from the college board!. 
