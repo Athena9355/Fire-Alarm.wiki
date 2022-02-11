@@ -23,6 +23,15 @@
 > * video may not contain: any distinguishing information about yourself, Voice narration
 > * video must be: .mp4, .wmv, .avi, or .mov, lest than 1 min, less than 30 MB
 
+
+### Rubric from CB
+![image](https://user-images.githubusercontent.com/89221238/153533327-a417dc54-246a-4516-a4b6-0a90b661281e.png)
+![image](https://user-images.githubusercontent.com/89221238/153533372-e12d624a-8888-42da-8ac0-60b1bf5f37a0.png)
+![image](https://user-images.githubusercontent.com/89221238/153533386-3b97dbc5-b9a7-4863-a407-cde5ce5012a0.png)
+![image](https://user-images.githubusercontent.com/89221238/153533400-ea9b171f-161d-452a-a344-47706fff6f2a.png)
+
+
+
 ### Description and Outline
 * In my create task project, I intended to create a memory game to improve my brain power. It enhances one’s memory through a fun and interactive game. 
 * The purpose of it is a memory game, where an array of 4 by 4 cards will be displayed. As there will be 16 cards total, there will be 8 unique images. The user must find the pairs for all the images by flipping 2 cards one by one. 
