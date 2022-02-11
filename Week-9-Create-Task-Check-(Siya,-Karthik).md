@@ -34,3 +34,9 @@
 
 
 ## Our Create Task Project Idea
+* The problem we aimed to solve is finding recipes for popular foods so someone stuck at home during the pandemic can still get a restaurant experience, and further their creativity. 
+* Our project idea is a program to search for meals, where you will get various food options and recipes in return. Oftentimes, people only have a general idea of what they want to eat, but our function will provide different types of that food. For example, entering "soup" will provide the user with a variety of different soups, along with the recipe to make them at home. 
+* We hope to implement 
+  * Search by name s
+  * Search by ingredient 
+  * Search by type (ex: vegetarian) 
