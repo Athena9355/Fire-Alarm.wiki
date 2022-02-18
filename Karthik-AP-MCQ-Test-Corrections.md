@@ -1,6 +1,7 @@
-<span class="c12">AP Computer Science Principles Practice AP MCQ and Test Corrections:</span>
+# AP Computer Science Principles Practice AP MCQ and Test Corrections
 
-<span class="c11">Karthik Valluri AP MCQ Practice Test Corrections:</span>
+## Karthik Valluri AP MCQ Practice Test Corrections:
+![](file:///C:/Users/karth/Downloads/AP%20MCQ%20Practice%20Exam%20Corrections%20-%20Karthik%20Valluri/images/image1.png)
 
 <span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 624.00px; height: 69.08px;">![](images/image1.png)</span>
 
