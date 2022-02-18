@@ -18,9 +18,7 @@
 
 <td class="c0" colspan="1" rowspan="1">
 
-<span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 291.38px; height: 172.04px;">
-![image2](https://user-images.githubusercontent.com/72475804/154751812-1f23ff95-0794-4379-a4ec-af76e343e95f.png)
-</span>
+<span style="overflow: hidden; display: inline-block; margin: 0.00px 0.00px; border: 0.00px solid #000000; transform: rotate(0.00rad) translateZ(0px); -webkit-transform: rotate(0.00rad) translateZ(0px); width: 291.38px; height: 172.04px;">![image2](https://user-images.githubusercontent.com/72475804/154751812-1f23ff95-0794-4379-a4ec-af76e343e95f.png)</span>
 
 </td>
 
