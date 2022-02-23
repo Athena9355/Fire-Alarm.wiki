@@ -115,4 +115,7 @@ const cards = document.querySelectorAll('.memory-card');
 cards.forEach(card => card.addEventListener('click', flipCard))
 ```
 
-_**3C (managing complexity)**_: This list activity is extremely crucial to my code, as it excellently manages the complexity of the program. The existence of the list allows for me to easily access each element of the list, and sequentially assign a value, or function to each of the card elements. If the list was not present in my code, I would have had to manually add the eventListener each image, making the code overbearing, and redundant. It would also create immense room for error, causing any small typo to break the code. 
+_**3C (managing complexity)**_: This list activity is extremely crucial to my code, as it excellently manages the complexity of the program. The existence of the list allows for me to easily access each element of the list, and sequentially assign a value, or function to each of the card elements. I am doing this using the forEach method, as it allows to loop through each card. If the list was not present in my code, I would have had to manually add the eventListener each image, making the code overbearing, and redundant. It would also create immense room for error, causing any small typo to break the code. 
+```
+cards.forEach(card => card.addEventListener('click', flipCard))
+```
