@@ -57,3 +57,6 @@ I also hope to jumble the cards upon refresh of the page, so the user can play i
   * in my code comes from the image swap function. I reused some of the code from my about me page. 
   * I used functions/procedures and followed the steps of creating one. These include naming it, setting the parameters, and having a defined output. 
   * I also used data abstraction by variables. I have an integer and string abstracted. 
+
+
+### Written Section of the Performance Task
