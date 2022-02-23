@@ -112,5 +112,6 @@ Here is an example of data attraction, as all the images for the cards are store
 and here is a place where the memory game list is invoked
 
 ```
-  cards.forEach(card => card.addEventListener('click', flipCard))
+const cards = document.querySelectorAll('.memory-card');
+cards.forEach(card => card.addEventListener('click', flipCard))
 ```
