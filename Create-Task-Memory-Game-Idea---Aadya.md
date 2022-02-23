@@ -45,3 +45,72 @@ I also hope to jumble the cards upon refresh of the page, so the user can play i
 ### Written Section of the Performance Task
 _**4A (purpose)**_:
 Many young kids, today are addicted to screens and are not as experienced at solving puzzles or playing other brain games. My memory game **project helps mitigate** this issue, as kids are challenged to remember pictures by visual recognition and match all the cards with their pairs. This ultimately contributes to increasing their brainpower. The **input** is the user clicking the cards with their mouse, and the **output** is the cards displaying themselves. When two cards are clicked, the **output** is responsible for matching the two cards. If the cards are the same, they are inactive throughout the rest of the game. If they are not the same, both cards are flipped over.
+
+_**3B (data abstraction)**_:
+
+Here is an example of data attraction, as all the images for the cards are stored under a section list called "memory-game"
+
+```
+<section class="memory-game">
+    <div class="memory-card" data-value="aurelia">
+        <img class="front-face" src="/static/images/aurelia.svg" alt="Aurelia" />
+        <img class="back-face" src="/static/images/Card_back_10.svg" alt="JS Badge" />
+    </div>
+    <div class="memory-card" data-value="aurelia">
+        <img class="front-face" src="/static/images/aurelia.svg" alt="Aurelia" />
+        <img class="back-face" src="/static/images/Card_back_10.svg" alt="JS Badge" />
+    </div>
+
+    <div class="memory-card" data-value="vue">
+        <img class="front-face" src="/static/images/vue.svg" alt="Vue" />
+        <img class="back-face" src="/static/images/Card_back_10.svg" alt="JS Badge" />
+    </div>
+    <div class="memory-card" data-value="vue">
+        <img class="front-face" src="/static/images/vue.svg" alt="Vue" />
+        <img class="back-face" src="/static/images/Card_back_10.svg" alt="JS Badge" />
+    </div>
+
+    <div class="memory-card" data-value="angular">
+        <img class="front-face" src="/static/images/angular.svg" alt="Angular" />
+        <img class="back-face" src="/static/images/Card_back_10.svg" alt="JS Badge" />
+    </div>
+    <div class="memory-card" data-value="angular">
+        <img class="front-face" src="/static/images/angular.svg" alt="Angular" />
+        <img class="back-face" src="/static/images/Card_back_10.svg" alt="JS Badge" />
+    </div>
+
+    <div class="memory-card" data-value="ember">
+        <img class="front-face" src="/static/images/ember.svg" alt="Ember" />
+        <img class="back-face" src="/static/images/Card_back_10.svg" alt="JS Badge" />
+    </div>
+    <div class="memory-card" data-value="ember">
+        <img class="front-face" src="/static/images/ember.svg" alt="Ember" />
+        <img class="back-face" src="/static/images/Card_back_10.svg" alt="JS Badge" />
+    </div>
+
+    <div class="memory-card" data-value="backbone">
+        <img class="front-face" src="/static/images/backbone.svg" alt="Backbone" />
+        <img class="back-face" src="/static/images/Card_back_10.svg" alt="JS Badge" />
+    </div>
+    <div class="memory-card" data-value="backbone">
+        <img class="front-face" src="/static/images/backbone.svg" alt="Backbone" />
+        <img class="back-face" src="/static/images/Card_back_10.svg" alt="JS Badge" />
+    </div>
+
+    <div class="memory-card" data-value="react">
+        <img class="front-face" src="/static/images/react.svg" alt="React" />
+        <img class="back-face" src="/static/images/Card_back_10.svg" alt="JS Badge" />
+    </div>
+    <div class="memory-card" data-value="react">
+        <img class="front-face" src="/static/images/react.svg" alt="React" />
+        <img class="back-face" src="/static/images/Card_back_10.svg" alt="JS Badge" />
+    </div>
+</section>
+
+```
+
+and here is a place where the memory game list is invoked
+
+```
+  cards.forEach(card => card.addEventListener('click', flipCard))
+```
