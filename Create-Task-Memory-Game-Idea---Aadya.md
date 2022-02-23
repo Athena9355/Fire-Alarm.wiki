@@ -47,7 +47,6 @@ _**4A (purpose)**_:
 Many young kids, today are addicted to screens and are not as experienced at solving puzzles or playing other brain games. My memory game **project helps mitigate** this issue, as kids are challenged to remember pictures by visual recognition and match all the cards with their pairs. This ultimately contributes to increasing their brainpower. The **input** is the user clicking the cards with their mouse, and the **output** is the cards displaying themselves. When two cards are clicked, the **output** is responsible for matching the two cards. If the cards are the same, they are inactive throughout the rest of the game. If they are not the same, both cards are flipped over.
 
 _**3B (data abstraction)**_:
-
 Here is an example of data attraction: all the images for the cards used in the game are stored under a section list called "memory-game", and each singular card is an element, "memory-card". Each element has a value assigned to it, to recognize its identity. 
 
 ```
