@@ -171,4 +171,65 @@ Here is a function that is being invoked:
 
     }
 ```
-In the flipCard function, we are accounting for two cards to be clicked and then result in them being flipped. When two of the cards are flipped, then a checkMatch function is **invoked**. This checkMatch function checks if the two flipped cards are the same or not. The checkMatch function invokes a function if the cards are the same, and invokes a separate function if they are not. As seen, checkMatch is being invoked else where in the code, causing it to run it. This function is crucial to the program, as it is necessary that we check if the cards match to proceed in the game.  
+In the flipCard function, we are accounting for two cards to be clicked and then result in them being flipped. When two of the cards are flipped, then a checkMatch function is **invoked**. This checkMatch function checks if the two flipped cards are the same or not. The checkMatch function invokes a function if the cards are the same, and invokes a separate function if they are not. As seen, checkMatch is being invoked else wherein the code, causing it to run it. This function is crucial to the program, as it is necessary that we check if the cards match to proceed in the game. 
+
+
+_** 2B (algorithmic implementation)**_: The below code segment utilizes the basic steps of an algorithm: sequencing, selection, and iteration. 
+
+
+
+```
+ let firstCard, secondCard;
+    function flipCard() {
+        this.classList.toggle('flip');
+
+
+        //first card
+        if (!hasFlippedCard) {
+            hasFlippedCard = true;
+            firstCard = this;
+
+        }
+            //second card
+           else{
+                hasFlippedCard = false
+            secondCard = this
+
+            console.log(firstCard.dataset.value);
+            console.log(secondCard.dataset.value);
+            checkMatch()
+            }
+    }
+
+    function checkMatch(){
+
+        if(firstCard.dataset.value === secondCard.dataset.value) {
+            //if it a match
+           disableCards()
+        }
+        else{
+            //cards did not match
+            unflip()
+            console.log("cards did not match")
+        }
+
+
+    }
+
+    function disableCards(){
+        firstCard.removeEventListener('click', flipCard)
+        secondCard.removeEventListener('click', flipCard)
+        console.log("cards matched!");
+
+    }
+
+    function unflip(){
+        setTimeout(() => {
+            firstCard.classList.remove('flip')
+            secondCard.classList.remove('flip')
+
+        }, 300);
+
+    }
+
+```
