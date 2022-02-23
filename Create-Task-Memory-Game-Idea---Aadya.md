@@ -48,7 +48,7 @@ Many young kids, today are addicted to screens and are not as experienced at sol
 
 _**3B (data abstraction)**_:
 
-Here is an example of data attraction, as all the images for the cards are stored under a section list called "memory-game"
+Here is an example of data attraction: all the images for the cards used in the game are stored under a section list called "memory-game", and each singular card is an element, "memory-card". Each element has a value assigned to it, to recognize its identity. 
 
 ```
 <section class="memory-game">
@@ -109,7 +109,7 @@ Here is an example of data attraction, as all the images for the cards are store
 
 ```
 
-and here is a place where the memory game list is invoked
+And here is a place where the memory game list is invoked. The first line defines the variable cards (each card in the "memory-game" list or each "memory-card". The second line loops through all the elements in the "memory-game" list and are assigned an eventListener to them, so if any of the cards are clicked, flipCard will be invoked. 
 
 ```
 const cards = document.querySelectorAll('.memory-card');
