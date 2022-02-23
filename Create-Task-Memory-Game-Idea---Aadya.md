@@ -120,7 +120,7 @@ _**3C (managing complexity)**_: This list activity is extremely crucial to my co
 cards.forEach(card => card.addEventListener('click', flipCard))
 ```
 
-_**3B(procedural abstraction)**_:
+_**3B(procedural abstraction)**_: Using the card.addEventListener, when a card is clicked, all the information about which card is clicked is known. This information is sent to flipCard as a **parameter**, causing the flipCard function to toggle the clicked card. This essentially reveals the clicked card, meaning we used it as a parameter to flipCard. 
 
 Here is a function uses parameters:
 ```
