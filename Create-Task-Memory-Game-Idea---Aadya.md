@@ -131,7 +131,7 @@ cards.forEach(card => card.addEventListener('click', flipCard))
 
 ```
 
-Using the card.addEventListener, when a card is clicked, all the information about which card is clicked is known. This information is sent to flipCard as a **parameter**, causing the flipCard function to toggle the clicked card. This essentially reveals the clicked card, meaning we used it as a parameter to flipCard, a step that is crucial to play the memory game. 
+Using the card.addEventListener, when a card is clicked, all the information about which card is clicked is known. This information is sent to flipCard as a **parameter**, causing the flipCard function to toggle the clicked card. This essentially reveals the clicked card or rotates in 180 degrees. This means we used it as a parameter to flipCard, a step that is crucial to play the memory game. 
 
 Here is a function that is being invoked:
 ```
@@ -172,4 +172,4 @@ Here is a function that is being invoked:
     }
 ```
 
-In this code section, 
+In the flipCard function, we are accounting for two cards to be clicked and then result in them being flipped. When two of the cards are flipped, then a checkMatch function is invoked. This checkMatch function checks if the two flipped cards are the same or not. The checkMatch function invokes a function if the cards are the same, and invokes a separate function if they are not. As seen, checkMatch is being invoked else where in the code, causing it to run it. This function is crucial to the program, as it is necessary that we check if the cards match to proceed in the game.  
