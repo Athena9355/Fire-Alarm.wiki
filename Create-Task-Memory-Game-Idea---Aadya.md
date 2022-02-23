@@ -6,23 +6,6 @@
 > * written response
 * We will be working in teams of two: Athena and Gaurish. We will work together on the program. 
 
-### General Requirements of Create Task
-* Code Requirements
-> * submitted in PDF file
-> * Include comments or acknowledgments for any part of the submitted program code that is not written by the students
-> * include inputs from one of the following: the user (including user actions that trigger events), a device, an online data stream, a file
-> * use a list or other collection type
-> * use at least one procedure that includes: procedure name, return type, multiple parameters. the procedure has to be called
-> * include an algorithm that includes sequencing, selection, and iteration
-> * output based on input
-
-* Video Requirements
-> * video that demonstrates the program
-> * **no collaboration**
-> * must demonstrate in the video: input to program,aAt least one aspect of the functionality of program, output produced by your program
-> * video may not contain: any distinguishing information about yourself, Voice narration
-> * video must be: .mp4, .wmv, .avi, or .mov, lest than 1 min, less than 30 MB
-
 
 ### Rubric from CB
 ![image](https://user-images.githubusercontent.com/89221238/153533327-a417dc54-246a-4516-a4b6-0a90b661281e.png)
