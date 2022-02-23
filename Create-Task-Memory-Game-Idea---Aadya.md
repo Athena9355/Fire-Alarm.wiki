@@ -119,3 +119,57 @@ _**3C (managing complexity)**_: This list activity is extremely crucial to my co
 ```
 cards.forEach(card => card.addEventListener('click', flipCard))
 ```
+
+_**3B(procedural abstraction)**_:
+
+Here is a function uses parameters:
+```
+cards.forEach(card => card.addEventListener('click', flipCard))
+ function flipCard() {
+        this.classList.toggle('flip');
+}
+
+```
+
+
+
+Here is a function that is being invoked:
+```
+  function flipCard() {
+        this.classList.toggle('flip');
+
+
+        //first card
+        if (!hasFlippedCard) {
+            hasFlippedCard = true;
+            firstCard = this;
+
+        }
+            //second card
+           else{
+                hasFlippedCard = false
+            secondCard = this
+
+            console.log(firstCard.dataset.value);
+            console.log(secondCard.dataset.value);
+            checkMatch()
+            }
+    }
+
+ function checkMatch(){
+
+        if(firstCard.dataset.value === secondCard.dataset.value) {
+            //if it a match
+           disableCards()
+        }
+        else{
+            //cards did not match
+            unflip()
+            console.log("cards did not match")
+        }
+
+
+    }
+```
+
+
