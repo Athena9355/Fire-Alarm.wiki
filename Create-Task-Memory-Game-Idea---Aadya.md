@@ -174,12 +174,17 @@ Here is a function that is being invoked:
 In the flipCard function, we are accounting for two cards to be clicked and then result in them being flipped. When two of the cards are flipped, then a checkMatch function is **invoked**. This checkMatch function checks if the two flipped cards are the same or not. The checkMatch function invokes a function if the cards are the same, and invokes a separate function if they are not. As seen, checkMatch is being invoked else wherein the code, causing it to run it. This function is crucial to the program, as it is necessary that we check if the cards match to proceed in the game. 
 
 
-_** 2B (algorithmic implementation)**_: The below code segment utilizes the basic steps of an algorithm: sequencing, selection, and iteration. 
+_**2B (algorithmic implementation)**_: The below code segment utilizes the basic steps of an algorithm: sequencing, selection, and iteration. In this segment, the _**sequencing**_is seen through the code being run in the exact order that was typed. Here, hasFlippedCard is set to false, before the flipCard function is called. After it is called, hasFlippedard is set to true, meaning the first card was clicked. If a card is clicked again, it would go into the flipCard function again. However, this time, hasFlippedCard will be true. There is an if conditional for this case; if it is true, then hasFlippedCard is false again. This would signify the second card is clicked. After two cards have been flipped, we need to check if the cards match, so the checkMatch function is invoked. As seen, the code is following order, as it goes straight down, like a list. 
 
+Moving on to the **selection**, let's explore inside the checkMatch function. There is selection being displayed, as a decision is taken, according to the circumstances. If the two cards match, then we must invoke the function disableCards. The disableCards() makes sure the matching cards are frozen, and are no longer clickable. Else, if they don't match, then the unflip function would be invoked. The unflip() unflips both the cards, do they have hidden again. This selection is done through an if/else condition.
+
+Lastly, I used **iteration**. As each card in the memory game list is assigned an eventListener, so, when the card is clicked, the below functions are evaluated for them. We are looping through all the cards, making this iteration. 
 
 
 ```
+cards.forEach(card => card.addEventListener('click', flipCard))
  let firstCard, secondCard;
+let hasFlippedCard = false;
     function flipCard() {
         this.classList.toggle('flip');
 
