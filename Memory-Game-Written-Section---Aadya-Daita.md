@@ -195,4 +195,22 @@ let hasFlippedCard = false;
 
 ```
 
-_**4C (testing)**_: fhejsk
+_**4C (testing)**_: Using the list in 3C, below are the two calls that pass different arguments. 
+
+```
+cards.forEach(card => card.addEventListener('click', flipCard))
+ function flipCard() {
+        this.classList.toggle('flip');
+}
+```
+Here is the flipCard call, which uses the list in 3C as an argument. Essentially, the addEventListener on each card is assigned through the forEach. Then, if a card is clicked, the value of the card is given to the flipCard call. This means that the value of the card is an argument for the flipCard call. When flipCard is invoked, the **condition** is whether the card is toggled or not. The **result **is the clicked card being toggled or is flipped 180 degrees. 
+
+```
+        document.getElementById("demo").addEventListener("click", reload);
+        function reload() {
+            location.reload();
+        }
+
+```
+
+At the bottom of the page, I have a javascript button. The argument in this situation is the clicking of the button. When the button is clicked, it is a call for the reload function to be executed. The condition that is being tested is whether or not the button is clicked. The end result of this is the page being reloaded, which resets all the values of the list elements (cards). 
