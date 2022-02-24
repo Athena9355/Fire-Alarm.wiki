@@ -43,3 +43,4 @@ I also hope to jumble the cards upon refresh of the page, so the user can play i
 
 
 ### [Written Section of The Performance Task](https://github.com/Athena9355/Fire-Alarm/wiki/Memory-Game-Written-Section---Aadya-Daita)
+(Use the above rubric to evaluate it!)
