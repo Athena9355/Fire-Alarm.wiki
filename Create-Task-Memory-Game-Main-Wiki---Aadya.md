@@ -41,9 +41,11 @@ I also hope to jumble the cards upon refresh of the page, so the user can play i
   * I used functions/procedures and followed the steps of creating one. These include naming it, setting the parameters, and having a defined output. 
   * I also used data abstraction by variables. I have an integer and string abstracted. 
 
-
-### [Written Section of The Performance Task](https://github.com/Athena9355/Fire-Alarm/wiki/Memory-Game-Written-Section---Aadya-Daita)
+### [Program Code](https://github.com/Athena9355/Fire-Alarm/blob/main/templates/memory_game/memory_game.html)
 (Use the above rubric to evaluate it!)
 
 ### [CB Video](https://youtu.be/ZTev5aKTyqM)
+(Use the above rubric to evaluate it!)
+
+### [Written Section of The Performance Task](https://github.com/Athena9355/Fire-Alarm/wiki/Memory-Game-Written-Section---Aadya-Daita)
 (Use the above rubric to evaluate it!)
