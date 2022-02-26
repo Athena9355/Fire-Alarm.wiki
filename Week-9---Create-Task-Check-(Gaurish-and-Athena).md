@@ -38,3 +38,7 @@
 
 
 ### Written Response
+3a)
+> i)The purpose is to create a pong game. The problem that we aimed to solve is that there is a lack of enjoyment among today's youth. With the rising challenges of economic inequality and global warming, teens today can often forget the enjoyment of just playing a simple game. <br><br>
+> ii)The program demonstrates two players, one controlled by the user and the other controlled by the computer. In the video, the player can click on the game to start the ball. The user controls the racket by moving their mouse up and down. The player can also adjust the level of difficulty or layout of the game by selecting the options in the box above the game. The numbers on the top represent the scores each player scored. <br><br>
+> iii)There are multiple inputs and outputs in the program. The motion of the player’s mouse is an input, and the output is the motion of the racket that follows the player’s mouse. <br><br>
