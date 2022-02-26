@@ -36,3 +36,5 @@
 > * We will make a random number generator that allows the player to have a chance of winning the AI
 > * We will add different levels to the game (i.e. the player can change the speed of the ball or the "accuracy" of the AI)
 
+
+### Written Response
