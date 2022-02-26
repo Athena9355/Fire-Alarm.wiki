@@ -53,3 +53,12 @@
 > **iii)** The name of the list is CHARS. <br><br>
 > **iv)** The data contains representation of numbers with 0 and 1. For example, the first line represents the number 0 and the second line represents the number 1. <br><br>
 > **v)** Without the list, when the numbers are called later in the program, I would need to rewrite the same sequences again and again instead of simply pulling from the list. This would result in a very long code that could be avoided by using the list above.<br><br>
+
+3c)
+> **i)**<br>
+![image](https://user-images.githubusercontent.com/89219573/155857571-d3a905aa-2c86-421d-a787-c04290c405aa.png)
+![image](https://user-images.githubusercontent.com/89219573/155857581-bce553d4-479e-4807-b6bc-9c45627074b3.png)
+![image](https://user-images.githubusercontent.com/89219573/155857585-cef055d2-55b2-427e-bbe6-9aae19d1626b.png)
+ <br><br>
+> **ii)**The program demonstrates two players, one controlled by the user and the other controlled by the computer. In the video, the player can click on the game to start the ball. The user controls the racket by moving their mouse up and down. The player can also adjust the level of difficulty or layout of the game by selecting the options in the box above the game. The numbers on the top represent the scores each player scored. <br><br>
+> **iii)**There are multiple inputs and outputs in the program. The motion of the player’s mouse is an input, and the output is the motion of the racket that follows the player’s mouse. <br><br>
