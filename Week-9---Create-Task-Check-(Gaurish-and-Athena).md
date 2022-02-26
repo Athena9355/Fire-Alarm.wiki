@@ -39,17 +39,17 @@
 
 ### Written Response
 3a)
-> i)The purpose is to create a pong game. The problem that we aimed to solve is that there is a lack of enjoyment among today's youth. With the rising challenges of economic inequality and global warming, teens today can often forget the enjoyment of just playing a simple game. <br><br>
-> ii)The program demonstrates two players, one controlled by the user and the other controlled by the computer. In the video, the player can click on the game to start the ball. The user controls the racket by moving their mouse up and down. The player can also adjust the level of difficulty or layout of the game by selecting the options in the box above the game. The numbers on the top represent the scores each player scored. <br><br>
-> iii)There are multiple inputs and outputs in the program. The motion of the player’s mouse is an input, and the output is the motion of the racket that follows the player’s mouse. <br><br>
+> **i)**The purpose is to create a pong game. The problem that we aimed to solve is that there is a lack of enjoyment among today's youth. With the rising challenges of economic inequality and global warming, teens today can often forget the enjoyment of just playing a simple game. <br><br>
+> **ii)**The program demonstrates two players, one controlled by the user and the other controlled by the computer. In the video, the player can click on the game to start the ball. The user controls the racket by moving their mouse up and down. The player can also adjust the level of difficulty or layout of the game by selecting the options in the box above the game. The numbers on the top represent the scores each player scored. <br><br>
+> **iii)**There are multiple inputs and outputs in the program. The motion of the player’s mouse is an input, and the output is the motion of the racket that follows the player’s mouse. <br><br>
 
 3b)
-> i) <br>
+> **i)** <br>
 ![image](https://user-images.githubusercontent.com/89219573/155857300-677693fe-e3b9-427e-9188-e934e5a81ef3.png)<br><br>
-> ii)<br>
+> **ii)**<br>
 ![image](https://user-images.githubusercontent.com/89219573/155857424-96efc745-7146-4aa8-8d6f-ed4a98783446.png)
 ![image](https://user-images.githubusercontent.com/89219573/155857430-99c99fc3-de52-4de3-b4f1-c59f7af12989.png)
 <br><br>
-> iii) The name of the list is CHARS. <br><br>
-> iv) The data contains representation of numbers with 0 and 1. For example, the first line represents the number 0 and the second line represents the number 1. <br><br>
-> v) Without the list, when the numbers are called later in the program, I would need to rewrite the same sequences again and again instead of simply pulling from the list. This would result in a very long code that could be avoided by using the list above.<br><br>
+> **iii)** The name of the list is CHARS. <br><br>
+> **iv)** The data contains representation of numbers with 0 and 1. For example, the first line represents the number 0 and the second line represents the number 1. <br><br>
+> **v)** Without the list, when the numbers are called later in the program, I would need to rewrite the same sequences again and again instead of simply pulling from the list. This would result in a very long code that could be avoided by using the list above.<br><br>
