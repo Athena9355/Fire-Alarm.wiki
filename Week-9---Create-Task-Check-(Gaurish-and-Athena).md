@@ -44,7 +44,9 @@
 > iii)There are multiple inputs and outputs in the program. The motion of the player’s mouse is an input, and the output is the motion of the racket that follows the player’s mouse. <br><br>
 
 3b)
-> i)![image](https://user-images.githubusercontent.com/89219573/155857300-677693fe-e3b9-427e-9188-e934e5a81ef3.png)<br><br>
-> ii) ![image](https://user-images.githubusercontent.com/89219573/155857424-96efc745-7146-4aa8-8d6f-ed4a98783446.png)
+> i) <br>
+![image](https://user-images.githubusercontent.com/89219573/155857300-677693fe-e3b9-427e-9188-e934e5a81ef3.png)<br><br>
+> ii)<br>
+![image](https://user-images.githubusercontent.com/89219573/155857424-96efc745-7146-4aa8-8d6f-ed4a98783446.png)
 ![image](https://user-images.githubusercontent.com/89219573/155857430-99c99fc3-de52-4de3-b4f1-c59f7af12989.png)
 <br><br>
