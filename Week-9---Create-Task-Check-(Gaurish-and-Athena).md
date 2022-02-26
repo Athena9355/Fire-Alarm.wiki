@@ -64,3 +64,12 @@
 ![image](https://user-images.githubusercontent.com/89219573/155857628-69772722-997d-4047-953b-c9055ca02b1f.png) <br><br>
 > **iii)** The function choosy is a series of if then statements that alters the variables used in the program. For example, some of the statements in the function change the initial speed of the ball while others change the color of the canvas background. The function contributes to the overall functionality of the program by providing the users to change the setting and difficulty of the game, further creating a better user experience.<br><br>
 > **iv)** The function is being called when the html button is clicked by the user. Then, according to the different button being clicked by the user, a different statement is executed. For example, when the abox is clicked, the first few lines of the function convert the id of abox into a constant a, then the statement if(a.checked){ vel = 250 } is executed.<br><br>
+
+3d) 
+> **i)** First call: When the checkbox with the id “a” is checked, it calls for the first segment of the procedure where a.checked is true and the variable vel is set to 250. <br> 
+Second call: When the checkbox with the id “f” is checked, it calls for the 6th if statement of the procedure where f.checked is true and the variable colorpicked is set to #00ff04.
+<br><br>
+> **ii)** Condition(s) tested by the first call: The condition that is being tested is whether or not the box with the id “a” is checked.
+<br> Condition(s) tested by the second call:The condition that is being tested is whether or not the box with the id “f” is checked.<br><br>
+> **iii)** Result of the first call: The result of the first call is that the initial velocity of the ball is set to 250. <br>
+Result of the second call: The result of the second call is that the color of the paddle and the ball are set to green.
