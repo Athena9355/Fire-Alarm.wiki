@@ -39,9 +39,9 @@
 
 ### Written Response
 3a)
-> **i)**The purpose is to create a pong game. The problem that we aimed to solve is that there is a lack of enjoyment among today's youth. With the rising challenges of economic inequality and global warming, teens today can often forget the enjoyment of just playing a simple game. <br><br>
-> **ii)**The program demonstrates two players, one controlled by the user and the other controlled by the computer. In the video, the player can click on the game to start the ball. The user controls the racket by moving their mouse up and down. The player can also adjust the level of difficulty or layout of the game by selecting the options in the box above the game. The numbers on the top represent the scores each player scored. <br><br>
-> **iii)**There are multiple inputs and outputs in the program. The motion of the player’s mouse is an input, and the output is the motion of the racket that follows the player’s mouse. <br><br>
+> **i)** The purpose is to create a pong game. The problem that we aimed to solve is that there is a lack of enjoyment among today's youth. With the rising challenges of economic inequality and global warming, teens today can often forget the enjoyment of just playing a simple game. <br><br>
+> **ii)** The program demonstrates two players, one controlled by the user and the other controlled by the computer. In the video, the player can click on the game to start the ball. The user controls the racket by moving their mouse up and down. The player can also adjust the level of difficulty or layout of the game by selecting the options in the box above the game. The numbers on the top represent the scores each player scored. <br><br>
+> **iii)** There are multiple inputs and outputs in the program. The motion of the player’s mouse is an input, and the output is the motion of the racket that follows the player’s mouse. <br><br>
 
 3b)
 > **i)** <br>
@@ -62,6 +62,5 @@
  <br><br>
 > **ii)** <br>
 ![image](https://user-images.githubusercontent.com/89219573/155857628-69772722-997d-4047-953b-c9055ca02b1f.png) <br><br>
-> **iii)**There are multiple inputs and outputs in the program. The motion of the player’s mouse is an input, and the output is the motion of the racket that follows the player’s mouse. <br><br>
 > **iii)** The function choosy is a series of if then statements that alters the variables used in the program. For example, some of the statements in the function change the initial speed of the ball while others change the color of the canvas background. The function contributes to the overall functionality of the program by providing the users to change the setting and difficulty of the game, further creating a better user experience.<br><br>
 > **iv)** The function is being called when the html button is clicked by the user. Then, according to the different button being clicked by the user, a different statement is executed. For example, when the abox is clicked, the first few lines of the function convert the id of abox into a constant a, then the statement if(a.checked){ vel = 250 } is executed.<br><br>
